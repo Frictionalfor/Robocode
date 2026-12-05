@@ -40,7 +40,7 @@
   ],
   "schedule": {
     "development_window_hours": 2,
-    "deadline_utc": "2026-12-05T21:00:00Z",
+    "deadline_utc": "2026-12-05T21:45:00Z",
     "notes": "Set when announced to all participants at the same time."
   },
   "submission": {

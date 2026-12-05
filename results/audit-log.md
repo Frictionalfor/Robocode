@@ -166,10 +166,10 @@ Matchup rule confirmed: win = more round wins than the opponent across 50 rounds
 | Item | Value |
 |---|---|
 | Window | 2 hours |
-| Start (UTC) | 2026-12-05T19:00:00Z |
-| Start (IST) | 2026-12-06T00:30:00+05:30 (6 December 2026, 00:30 IST) |
-| Freeze (UTC) | 2026-12-05T21:00:00Z |
-| Freeze (IST) | 2026-12-06T02:30:00+05:30 (6 December 2026, 02:30 IST) |
+| Start (UTC) | 2026-12-05T19:45:00Z |
+| Start (IST) | 2026-12-06T01:15:00+05:30 (6 December 2026, 01:15 IST) |
+| Freeze (UTC) | 2026-12-05T21:45:00Z |
+| Freeze (IST) | 2026-12-06T03:15:00+05:30 (6 December 2026, 03:15 IST) |
 
 ### Participant availability
 
@@ -195,7 +195,8 @@ Evidence: OpenJDK 21.0.13.1 installed on Arch Linux; `java -version` and `javac 
 
 | Item | Value |
 |---|---|
-| Commit SHA | `d87e779cdae512a5edc59446637e84e0fbaca5aafd5ae6b434fa22ebfbc97be6` |
+| Commit SHA | `62f3d0f2b03257a4ef61edbb94f7ee5d8cf736e6a13c9b6d11d2b5632fa031e8` |
+| SHA note | Amended once before start; the amended commit is the baseline |
 | Message | `Season 1 baseline: rules, config, tooling, M0/M1 evidence` |
 | Branch | `main` |
 | Command | `git log -1 --format=%H` |
@@ -207,3 +208,20 @@ Competitor workspace layout created at this commit:
 - `competitors/antigravity/submission/src/`, `competitors/antigravity/work/` + empty scaffold files
 - `competitors/codex/submission/src/`, `competitors/codex/work/` + empty scaffold files
 - `competitors/copilot/submission/src/`, `competitors/copilot/work/` + empty scaffold files
+
+## Organizer error — early start (2026-12-06)
+
+**Actor:** Organizer  
+**Date (UTC):** 2026-12-05 (discovered 2026-12-06 IST)
+
+All four agents were given early access before the official start time. File timestamp analysis showed that kilo, antigravity, and copilot all wrote source and submission files before the announced start of 2026-12-05T19:00:00Z (00:30 IST, 6 Dec). The earlier workspace contents are preserved in the evidence archive below. The earlier work is void and is not part of Season 1 results.
+
+### Evidence archive
+
+| Item | Value |
+|---|---|
+| Archive path | `/home/frictional/season1-evidence/prestart-competitors-20261205T193146Z.tar.gz` |
+| SHA-256 | `a5e4d12682c4da924c4eac60d7453aa807b9e77bb60dc294a1c529ff23c46572` |
+| Entries (`tar tzf … \| wc -l`) | 422 |
+| Created (UTC) | 2026-12-05T19:31:46Z |
+| Command | `tar czf "$ARCHIVE" competitors` from `~/RoboCodeBattle` |
