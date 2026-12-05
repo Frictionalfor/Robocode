@@ -1,0 +1,21 @@
+{
+  "_comment": "Template. Replace every placeholder. Consumed by arena/validator/validate_submission.py.",
+  "participant": "Kilo AI",
+  "code": "KIL",
+  "robot_name": "EXAMPLE_ROBOT_NAME",
+  "robot_class": "com.example.ExampleRobot",
+  "engine_version": "1.13.0",
+  "jdk_version": "21",
+  "autonomy": {
+    "level": "autonomous",
+    "human_wrote_or_edited_source": false,
+    "tools_used": ["<agent tool name>"],
+    "model": "<model name if known, otherwise null>",
+    "manual_interventions": "<describe any human action, or 'none'>"
+  },
+  "provenance": {
+    "commit_sha": null,
+    "artifact_sha256": null,
+    "frozen_at_utc": null
+  }
+}

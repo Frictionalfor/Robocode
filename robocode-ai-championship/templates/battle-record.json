@@ -1,0 +1,22 @@
+{
+  "_comment": "Template for one battle record. Values shown are examples and are NOT results.",
+  "battle_id": "S01-M1-A-R01",
+  "season": "01",
+  "matchup": "M1",
+  "orientation": "A",
+  "robots": {
+    "robot_1": {"code": "KIL", "commit_sha": null, "artifact_sha256": null},
+    "robot_2": {"code": "AGY", "commit_sha": null, "artifact_sha256": null}
+  },
+  "engine": {"name": "Robocode Classic", "version": "1.13.0", "sha256": null},
+  "jdk_version": null,
+  "config_sha256": null,
+  "rounds": [
+    {"round": 1, "winner": "KIL", "official_score": {"KIL": null, "AGY": null}, "damage_dealt": {"KIL": null, "AGY": null}, "survival_time": {"KIL": null, "AGY": null}, "failure": null}
+  ],
+  "status": "not_run",
+  "classification": null,
+  "started_at_utc": null,
+  "ended_at_utc": null,
+  "rerun_of": null
+}

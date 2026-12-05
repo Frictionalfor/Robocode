@@ -1,0 +1,39 @@
+# Java / build
+*.class
+*.jar
+!arena/**/*.jar
+target/
+build/
+out/
+*.log
+
+# Robocode runtime output
+robots/
+battles/
+.robocode/
+*.bat.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# IDEs / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*.swp
+
+# Generated artifacts (battle records are committed only from the official run)
+results/raw/
+results/tmp/
+*.replay
+*.zip
+!release/*.zip
+
+# Secrets
+.env
+*.pem
+*token*

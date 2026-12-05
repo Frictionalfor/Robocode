@@ -1,0 +1,63 @@
+{
+  "season": "01",
+  "name": "Robocode AI Championship — Season 1",
+  "status": "PROPOSED",
+  "engine": {
+    "name": "Robocode Classic",
+    "version": "1.13.0",
+    "version_status": "VERIFIED",
+    "source_url": "https://github.com/robo-code/robocode/releases/download/v1.13.0/robocode-1.13.0-setup.jar",
+    "sha256": "8c5ab5d808c4b71a07f6a9f9a708bf8ea79e43b4f11e3470590b6d6bb5826e01",
+    "notes": "Downloaded 2026-12-05 from official GitHub release tag v1.13.0 (published 2026-12-02). SHA-256 verified by sha256sum. Official docs state Java 8 or newer required. Java 21 falls within that range. Control API signatures confirmed from Javadoc embedded in the setup JAR."
+  },
+  "jdk": {
+    "version": "21",
+    "candidates": ["21", "17"],
+    "version_status": "VERIFIED",
+    "notes": "OpenJDK 21.0.13.1 installed and confirmed via java -version / javac -version on 2026-12-05. Official Robocode ReadMe (robocode.sourceforge.io/docs/ReadMe.html) states 'Java 8 or newer must be installed'. Java 21 satisfies that requirement. No explicit ceiling is stated in the docs."
+  },
+  "participants": [
+    {"name": "Kilo AI", "code": "KIL", "workspace": "competitors/kilo", "branch": "season1/kilo"},
+    {"name": "Google Antigravity (Agy)", "code": "AGY", "workspace": "competitors/antigravity", "branch": "season1/antigravity"},
+    {"name": "OpenAI Codex", "code": "COD", "workspace": "competitors/codex", "branch": "season1/codex"},
+    {"name": "GitHub Copilot", "code": "COP", "workspace": "competitors/copilot", "branch": "season1/copilot"}
+  ],
+  "format": {
+    "type": "round-robin",
+    "matchups": "all unordered pairs of participants, in participant order",
+    "orientations_per_matchup": 2,
+    "rounds_per_orientation": 25,
+    "robots_per_battle": 2,
+    "battlefield": {"width": 800, "height": 600}
+  },
+  "league_points": {"win": 3, "draw": 1, "loss": 0},
+  "tie_breakers": [
+    "head_to_head_league_points",
+    "official_robocode_score",
+    "total_damage_dealt",
+    "total_round_wins",
+    "average_survival_time"
+  ],
+  "schedule": {
+    "development_window_hours": null,
+    "deadline_utc": null,
+    "notes": "Set when announced to all participants at the same time."
+  },
+  "submission": {
+    "max_total_bytes": 1048576,
+    "required_files": ["submission.json", "README.md"],
+    "required_directories": ["src"],
+    "forbidden_extensions": [".class", ".jar"]
+  },
+  "determinism": {
+    "seed": null,
+    "claim": "Deterministic replay is not claimed. Enabled only if the verified engine supports seeding."
+  },
+  "resource_limits": {
+    "status": "PLANNED",
+    "cpu_cores": null,
+    "memory_mb": null,
+    "battle_timeout_seconds": null,
+    "notes": "Set during M2 after measuring the verified engine."
+  }
+}
