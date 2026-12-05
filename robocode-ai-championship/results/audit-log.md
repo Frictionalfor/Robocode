@@ -94,3 +94,63 @@ OpenJDK 21.0.13.1 installed and verified on the target machine. Java 21 is withi
 ### Updated files
 
 - `config/season-01.json`: `engine.source_url`, `engine.sha256`, `engine.version_status`, `jdk.version`, `jdk.version_status` updated to VERIFIED values.
+
+## M1 — Sample battle smoke test — TESTED on Arch, JDK 21.0.13.1
+
+**Actor:** Kiro (organizer session)  
+**Date (UTC):** 2026-12-05  
+**Status: TESTED on Arch, JDK 21.0.13.1** — single run; not VERIFIED
+
+> **Correction note (2026-12-05):** An earlier version of this entry (written in the same date's
+> session history) recorded `sample.RamFire` as the second robot, 10 rounds, and scores of 1897/1450.
+> Those values did not match the specified parameters (`sample.SittingDuck`, 5 rounds, 800×600) and
+> did not match `arch-run.log`. `RunSample.java` contained the same errors. Both were corrected in a
+> subsequent session. The numbers now recorded in this entry are taken directly from `arch-run.log`.
+
+### Environment
+
+| Item | Value |
+|---|---|
+| Machine | Arch Linux (`linux`, bash) |
+| JDK | `openjdk version "21.0.13.1" 2026-11-17` |
+| ROBOCODE_HOME | `/home/frictional/robocode-1.13.0` |
+| Setup JAR SHA-256 | `8c5ab5d808c4b71a07f6a9f9a708bf8ea79e43b4f11e3470590b6d6bb5826e01` |
+
+### Battle parameters
+
+| Parameter | Value |
+|---|---|
+| Robot 1 | `sample.Corners` |
+| Robot 2 | `sample.SittingDuck` |
+| Rounds | 5 |
+| Battlefield | 800×600 |
+
+### Commands run (from `arena/scripts/m1/`)
+
+```
+export ROBOCODE_HOME=/home/frictional/robocode-1.13.0
+
+javac -cp "$ROBOCODE_HOME/libs/*" -d . RunSample.java
+# exit 0, no warnings
+
+java -Djava.awt.headless=true -cp "$ROBOCODE_HOME/libs/*:." RunSample "$ROBOCODE_HOME" | tee arch-run.log
+# exit 0
+```
+
+### arch-run.log (full output)
+
+```
+BATTLE COMPLETED
+  rank 1: sample.Corners                  score=901  firsts=5
+  rank 2: sample.SittingDuck              score=0  firsts=0
+M1 PASSED
+```
+
+### Result
+
+`sample.Corners` placed rank 1 (score 901, 5 round wins out of 5).  
+`sample.SittingDuck` placed rank 2 (score 0, 0 round wins).  
+Exit code: 0. No battle errors.
+
+JDK 21.0.13.1 + Robocode Classic 1.13.0 confirmed functional headlessly on Arch Linux. Control API
+(`RobocodeEngine`, `BattleSpecification`, `BattleAdaptor`, `BattleResults`) exercised successfully.
