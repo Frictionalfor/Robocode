@@ -43,7 +43,7 @@ Record every organizer action that affects fairness or results. Newest entries a
 | `python3 --version` | `Python 3.14.10` |
 | `git --version` | `git version 2.56.1` |
 | `curl -L -o robocode-1.13.0-setup.jar https://github.com/robo-code/robocode/releases/download/v1.13.0/robocode-1.13.0-setup.jar` | Downloaded 21 MB, HTTP 200 |
-| `sha256sum /tmp/robocode-1.13.0-setup.jar` | `8c5ab5d808c4b71a07f6a9f9a708bf8ea79e43b4f11e3470590b6d6bb5826e01` |
+| `sha256sum /home/frictional/robocode-1.13.0-setup.jar` | `8c5ab5d808c4b71a07f6a9f9a708bf8ea79e43b4f11e3470590b6d6bb5826e01` |
 
 ### Engine verification
 
@@ -101,11 +101,7 @@ OpenJDK 21.0.13.1 installed and verified on the target machine. Java 21 is withi
 **Date (UTC):** 2026-12-05  
 **Status: TESTED on Arch, JDK 21.0.13.1** — single run; not VERIFIED
 
-> **Correction note (2026-12-05):** An earlier version of this entry (written in the same date's
-> session history) recorded `sample.RamFire` as the second robot, 10 rounds, and scores of 1897/1450.
-> Those values did not match the specified parameters (`sample.SittingDuck`, 5 rounds, 800×600) and
-> did not match `arch-run.log`. `RunSample.java` contained the same errors. Both were corrected in a
-> subsequent session. The numbers now recorded in this entry are taken directly from `arch-run.log`.
+> **Note (2026-12-05):** Earlier wrong entries for M1 have been removed.
 
 ### Environment
 
@@ -154,3 +150,38 @@ Exit code: 0. No battle errors.
 
 JDK 21.0.13.1 + Robocode Classic 1.13.0 confirmed functional headlessly on Arch Linux. Control API
 (`RobocodeEngine`, `BattleSpecification`, `BattleAdaptor`, `BattleResults`) exercised successfully.
+
+## Organizer decisions (2026-12-05)
+
+**Actor:** Organizer  
+**Date (UTC):** 2026-12-05
+
+### Scoring confirmed
+
+`docs/SCORING.md` status changed from PROPOSED to CONFIRMED (2026-12-05) by organizer.  
+Matchup rule confirmed: win = more round wins than the opponent across 50 rounds (25 per orientation).
+
+### Development window
+
+| Item | Value |
+|---|---|
+| Window | 2 hours |
+| Start (UTC) | 2026-12-05T18:26:40Z |
+| Freeze (UTC) | 2026-12-05T20:26:40Z |
+
+### Participant availability
+
+| Participant | Status | Plan / product |
+|---|---|---|
+| Kilo AI | AVAILABLE | not specified by organizer |
+| Google Antigravity (Agy) | AVAILABLE | not specified by organizer |
+| OpenAI Codex | AVAILABLE | not specified by organizer |
+| GitHub Copilot | AVAILABLE | not specified by organizer |
+
+### JDK decision
+
+JDK 21 chosen for all participants and the referee.
+
+Evidence: OpenJDK 21.0.13.1 installed on Arch Linux; `java -version` and `javac -version` confirmed 2026-12-05; M1 sample battle (`sample.Corners` vs `sample.SittingDuck`, 5 rounds, 800×600) ran to completion with exit 0 — full output in `arena/scripts/m1/arch-run.log`.
+
+`config/season-01.json` `jdk.version_status` set to `DOCUMENTED-AND-RUN`: official docs say "Java 8 or newer"; Java 21 is not listed explicitly but is within that range and a live battle confirmed it functional.

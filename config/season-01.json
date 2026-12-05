@@ -13,8 +13,8 @@
   "jdk": {
     "version": "21",
     "candidates": ["21", "17"],
-    "version_status": "VERIFIED",
-    "notes": "OpenJDK 21.0.13.1 installed and confirmed via java -version / javac -version on 2026-12-05. Official Robocode ReadMe (robocode.sourceforge.io/docs/ReadMe.html) states 'Java 8 or newer must be installed'. Java 21 satisfies that requirement. No explicit ceiling is stated in the docs."
+    "version_status": "DOCUMENTED-AND-RUN",
+    "notes": "OpenJDK 21.0.13.1 installed and confirmed via java -version / javac -version on 2026-12-05. Official Robocode ReadMe (robocode.sourceforge.io/docs/ReadMe.html) states 'Java 8 or newer must be installed'. Java 21 is not listed explicitly but falls within that range and a live battle ran successfully (M1, arch-run.log)."
   },
   "participants": [
     {"name": "Kilo AI", "code": "KIL", "workspace": "competitors/kilo", "branch": "season1/kilo"},
@@ -39,8 +39,8 @@
     "average_survival_time"
   ],
   "schedule": {
-    "development_window_hours": null,
-    "deadline_utc": null,
+    "development_window_hours": 2,
+    "deadline_utc": "2026-12-05T20:26:40Z",
     "notes": "Set when announced to all participants at the same time."
   },
   "submission": {

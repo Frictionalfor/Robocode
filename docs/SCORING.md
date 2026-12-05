@@ -1,6 +1,6 @@
 # Scoring
 
-Status: **PROPOSED**. The rules here are implemented in `arena/scoring/league.py` and tested with synthetic data. They must be confirmed by the organizer before the season.
+Status: **CONFIRMED (2026-12-05)**. The rules here are implemented in `arena/scoring/league.py` and tested with synthetic data. They must be confirmed by the organizer before the season.
 
 ## 1. Two separate scores
 
