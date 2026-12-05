@@ -195,8 +195,8 @@ Evidence: OpenJDK 21.0.13.1 installed on Arch Linux; `java -version` and `javac 
 
 | Item | Value |
 |---|---|
-| Commit SHA | `62f3d0f2b03257a4ef61edbb94f7ee5d8cf736e6a13c9b6d11d2b5632fa031e8` |
-| SHA note | Amended once before start; the amended commit is the baseline |
+| Commit SHA | `e1a027b62fe2827f4f983792d60def2c66bb5a3988f1b92145811e05f7eee17d` |
+| SHA note | Restart baseline, amended 2026-12-06 01:04 IST |
 | Message | `Season 1 baseline: rules, config, tooling, M0/M1 evidence` |
 | Branch | `main` |
 | Command | `git log -1 --format=%H` |
