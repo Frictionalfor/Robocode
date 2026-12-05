@@ -166,8 +166,10 @@ Matchup rule confirmed: win = more round wins than the opponent across 50 rounds
 | Item | Value |
 |---|---|
 | Window | 2 hours |
-| Start (UTC) | 2026-12-05T18:26:40Z |
-| Freeze (UTC) | 2026-12-05T20:26:40Z |
+| Start (UTC) | 2026-12-05T19:00:00Z |
+| Start (IST) | 2026-12-06T00:30:00+05:30 (6 December 2026, 00:30 IST) |
+| Freeze (UTC) | 2026-12-05T21:00:00Z |
+| Freeze (IST) | 2026-12-06T02:30:00+05:30 (6 December 2026, 02:30 IST) |
 
 ### Participant availability
 
@@ -185,3 +187,23 @@ JDK 21 chosen for all participants and the referee.
 Evidence: OpenJDK 21.0.13.1 installed on Arch Linux; `java -version` and `javac -version` confirmed 2026-12-05; M1 sample battle (`sample.Corners` vs `sample.SittingDuck`, 5 rounds, 800×600) ran to completion with exit 0 — full output in `arena/scripts/m1/arch-run.log`.
 
 `config/season-01.json` `jdk.version_status` set to `DOCUMENTED-AND-RUN`: official docs say "Java 8 or newer"; Java 21 is not listed explicitly but is within that range and a live battle confirmed it functional.
+
+## Baseline commit (2026-12-05)
+
+**Actor:** Organizer  
+**Date (UTC):** 2026-12-05
+
+| Item | Value |
+|---|---|
+| Commit SHA | `d87e779cdae512a5edc59446637e84e0fbaca5aafd5ae6b434fa22ebfbc97be6` |
+| Message | `Season 1 baseline: rules, config, tooling, M0/M1 evidence` |
+| Branch | `main` |
+| Command | `git log -1 --format=%H` |
+
+This is the commit all four competitor workspaces must start from. All four clones must show this SHA before development begins (see `docs/AGENT_SETUP.md` section 1).
+
+Competitor workspace layout created at this commit:
+- `competitors/kilo/submission/src/`, `competitors/kilo/work/` + empty scaffold files
+- `competitors/antigravity/submission/src/`, `competitors/antigravity/work/` + empty scaffold files
+- `competitors/codex/submission/src/`, `competitors/codex/work/` + empty scaffold files
+- `competitors/copilot/submission/src/`, `competitors/copilot/work/` + empty scaffold files
