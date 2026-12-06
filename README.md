@@ -126,6 +126,18 @@ timeline
     2026-12-06 : Verification complete
 ```
 
+## Season 1 official results (verified run, 2026-12-06)
+
+League points per competitor (league points, not official Robocode scores):
+
+```mermaid
+xychart-beta
+    title "League points"
+    x-axis [AGY, COP, COD, KIL]
+    y-axis "League points" 0 --> 10
+    bar [9, 6, 3, 0]
+```
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Rule changes must be made before development starts or recorded as amendments.
