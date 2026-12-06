@@ -10,7 +10,7 @@ async function load() {
     const tbody = document.querySelector('#lb tbody');
     standings.standings.forEach((s, i) => {
       const tr = document.createElement('tr');
-      tr.innerHTML = `<td class="rank center">${s.place}</td><td>${s.code}</td><td class="center">${s.name}</td><td class="num mono">${s.league_points}</td><td><div class="bar" style="transition-delay:${i*60}ms" data-w="${s.league_points}"></div></td>`;
+      tr.innerHTML = `<td class="rank center">${s.place}</td><td class="center">${s.code}</td><td class="center">${s.name}</td><td class="num mono center">${s.league_points}</td><td><div class="bar" style="transition-delay:${i*60}ms" data-w="${s.league_points}"></div></td>`;
       tbody.appendChild(tr);
     });
     requestAnimationFrame(() => {
