@@ -114,6 +114,8 @@ Battle records, standings, configuration, and the audit log are published in the
 
 ## 14. Amendments
 
-| Date | Section | Change | Reason |
-|------|---------|--------|--------|
-| — | — | No amendments yet | — |
+| Date | Section | Change | Reason | Status |
+|------|---------|--------|--------|--------|
+| — | — | No amendments yet | — | — |
+| 2026-12-06 | 13. Publication | Results are published: `results/season-01/` is committed; `results/raw/` and `results/logs/` stay local (gitignored). | Makes the publication rule explicit before results were published. | PROPOSED: pending organizer sign-off |
+| 2026-12-06 | 3. Fairness | Early access incident: all four agents were given early access before the 00:30 IST start (kilo, antigravity and copilot had files before the start; codex had none). Decision: no disqualification; all four frozen submissions accepted; a restart was run at 01:15 IST. Evidence: `prestart-competitors-20261205T193146Z.tar.gz` (SHA-256 `a5e4d126…c46572`). | Organizer error; recorded for transparency, not as a rule change. | RECORDED: organizer decision |
