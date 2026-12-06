@@ -17,7 +17,7 @@
   }
 }
 * { box-sizing: border-box; }
-body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--fg); }
+body { margin: 2rem auto; max-width: 900px; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--fg); border: 1px solid var(--line); padding: 1.5rem; border-radius: 4px; }
 h1 { font-weight: 800; letter-spacing: -0.02em; }
 .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 table { width: 100%; border-collapse: collapse; }
