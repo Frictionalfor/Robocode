@@ -108,8 +108,8 @@ Status labels follow the roadmap in [docs/ROADMAP.md](docs/ROADMAP.md): PLANNED,
 | Robocode engine version and JDK verification | PLANNED (M0) | Not performed in this session |
 | Sample robot and local battle | PLANNED (M1) | Not performed |
 | Container/VM isolation | PLANNED (M2–M4) | Documented only; not implemented |
-| Web dashboard | PLANNED (M6) | Placeholder only |
-| Season 1 tournament | PLANNED (M5) | No battles have been run |
+| Web dashboard | TESTED (M6) | Static page reads standings.json |
+| Season 1 tournament | TESTED, VERIFIED (M5) | 300 records, standings published |
 
 No battle results exist in this repository yet.
 
