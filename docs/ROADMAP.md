@@ -12,7 +12,7 @@ A milestone is OFFICIAL only after the organizer records it as complete in `resu
 | M4 | Agent workspace setup and fairness verification | TESTED | Four isolated workspaces created; fairness checklist: results/fairness-checklist-season01.md |
 | M5 | Full Season 1 tournament | TESTED, VERIFIED | 300 records; hash check passed; standings reproduced (sha256 2fdb0a8c...); audit-log entry Season 1 official run |
 | M6 | Dashboard and historical statistics | TESTED | Static page reads standings.json and matchups.json |
-| M7 | Season 2 improvements | PLANNED | Amendments and lessons from Season 1 recorded |
+| M7 | Season 2 improvements | PLANNED | Lessons: early start; attribution bug in test records; exception counting limit; survival tracking; metadata file names |
 
 ## Dependencies
 
