@@ -38,3 +38,5 @@ results/tmp/
 .env
 *.pem
 *token*
+competitors/*/work/
+**/test-home/
