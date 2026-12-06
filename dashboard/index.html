@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Season 1 Dashboard</title></head>
+<body>
+<h1>Season 1 Leaderboard</h1>
+<table id="lb"><thead><tr><th>Place</th><th>Code</th><th>Name</th><th>League points</th></tr></thead><tbody></tbody></table>
+<h2>Matchup outcomes</h2>
+<table id="mu"><thead><tr><th>Matchup</th><th>Wins</th></tr></thead><tbody></tbody></table>
+<script>
+fetch('../results/season-01/standings.json').then(r=>r.json()).then(d=>{
+  const tb=document.querySelector('#lb tbody');
+  d.standings.forEach(s=>{const tr=document.createElement('tr');tr.innerHTML=`<td>${s.place}</td><td>${s.code}</td><td>${s.name}</td><td>${s.league_points}</td>`;tb.appendChild(tr);});
+});
+fetch('matchups.json').then(r=>r.json()).then(d=>{
+  const tb=document.querySelector('#mu tbody');
+  Object.keys(d).forEach(m=>{const tr=document.createElement('tr');tr.innerHTML=`<td>${m}</td><td>${JSON.stringify(d[m])}</td>`;tb.appendChild(tr);});
+});
+</script>
+</body>
+</html>
