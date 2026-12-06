@@ -13,7 +13,7 @@ jobs:
     steps:
       - name: Checkout with manual git clone
         run: |
-          git clone --depth 0 https://github.com/Frictionalfor/Robocode.git .
+          git clone https://github.com/Frictionalfor/Robocode.git .
           git config --global user.email "actions@github.com"
           git config --global user.name "GitHub Actions"
 
