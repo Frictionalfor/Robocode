@@ -9,7 +9,7 @@ A milestone is OFFICIAL only after the organizer records it as complete in `resu
 | M1 | Sample robot and successful local battle | PLANNED | Sample compiles and runs a battle; output saved |
 | M2 | Tournament runner using the verified Control API | PLANNED | Runs one battle from a spec and writes a valid battle record; runs under the isolation controls |
 | M3 | Submission validator and result parser | TESTED | Unit tests pass; parser tested on real engine output (300 records, 6 matchups, 50 rounds each) |
-| M4 | Agent workspace setup and fairness verification | PLANNED | Four isolated workspaces created; fairness checklist complete |
+| M4 | Agent workspace setup and fairness verification | TESTED | Four isolated workspaces created; fairness checklist: results/fairness-checklist-season01.md |
 | M5 | Full Season 1 tournament | PLANNED | 300 battle records, standings, frozen hashes, published audit log |
 | M6 | Dashboard and historical statistics | PLANNED | Dashboard reads `results/`; no hard-coded numbers |
 | M7 | Season 2 improvements | PLANNED | Amendments and lessons from Season 1 recorded |
