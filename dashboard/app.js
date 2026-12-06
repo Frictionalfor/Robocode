@@ -5,6 +5,13 @@ const ROBOT_ICONS = {
   COP: `<svg class="robot-icon" viewBox="0 0 24 24" fill="none" stroke="var(--cop)" stroke-width="2"><path d="M12 3 L4 9 v6 l8 6 8-6 v-6 Z"/><line x1="12" y1="3" x2="12" y2="15"/></svg>`,
 };
 
+const TEAM_COLORS = {
+  KIL: 'var(--kil)',
+  AGY: 'var(--agy)',
+  COD: 'var(--cod)',
+  COP: 'var(--cop)',
+};
+
 async function load() {
   try {
     const [sRes, mRes] = await Promise.all([
@@ -25,6 +32,21 @@ async function load() {
       document.querySelectorAll('.bar').forEach(b => {
         const max = Math.max(...standings.standings.map(s=>s.league_points)) || 1;
         b.style.width = (b.dataset.w / max * 100) + '%';
+      });
+    });
+    // chart
+    const chart = document.querySelector('#chart');
+    const maxPts = Math.max(...standings.standings.map(s=>s.league_points)) || 1;
+    standings.standings.forEach((s, i) => {
+      const row = document.createElement('div');
+      row.className = 'chart-row';
+      row.style.animationDelay = `${i * 60}ms`;
+      row.innerHTML = `<div class="chart-label">${ROBOT_ICONS[s.code]} ${s.code}</div><div class="chart-bar"><div class="chart-fill" style="background:${TEAM_COLORS[s.code]}; transition-delay:${i*60}ms" data-w="${s.league_points}"></div></div><div class="mono" style="min-width:3rem;text-align:right">${s.league_points}</div>`;
+      chart.appendChild(row);
+    });
+    requestAnimationFrame(() => {
+      document.querySelectorAll('.chart-fill').forEach(b => {
+        b.style.width = (b.dataset.w / maxPts * 100) + '%';
       });
     });
     const mu = document.querySelector('#mu');
