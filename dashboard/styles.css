@@ -24,14 +24,26 @@ table { width: 100%; border-collapse: collapse; }
 th, td { padding: 0.5rem; border-bottom: 1px solid var(--line); }
 td.num { text-align: right; font-variant-numeric: tabular-nums; }
 td.center { text-align: center; }
-.bar { height: 6px; background: var(--bar); width: 0; transition: width 600ms ease; }
+.bar { height: 6px; background: var(--bar); width: 0; transition: width 800ms cubic-bezier(0.22, 1, 0.36, 1); }
 .matchup { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.75rem; }
-.matchup-cell { border: 1px solid var(--line); padding: 0.75rem; opacity: 0; }
+.matchup-cell { border: 1px solid var(--line); padding: 0.75rem; opacity: 0; transform: translateY(8px); }
 @media (prefers-reduced-motion: no-preference) {
-  .matchup-cell { transition: opacity 400ms ease; }
+  .matchup-cell { transition: opacity 500ms ease, transform 500ms ease; }
+  tr { animation: rowFade 600ms ease both; }
+  @keyframes rowFade {
+    from { opacity: 0; transform: translateY(-4px); }
+  }
 }
 @media (prefers-reduced-motion: reduce) {
-  .matchup-cell { opacity: 1; }
+  .matchup-cell { opacity: 1; transform: none; }
   .bar { transition: none; }
+  tr { animation: none; }
 }
 .winner { color: var(--accent); font-weight: 700; }
+tr:hover { background: var(--line); }
+th { text-align: left; color: var(--muted); font-weight: 600; }
+.sub { color: var(--muted); font-size: 0.9rem; }
+@media (max-width: 480px) {
+  body { margin: 1rem; padding: 1rem; }
+  th, td { padding: 0.4rem; font-size: 0.9rem; }
+}

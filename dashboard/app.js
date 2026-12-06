@@ -10,6 +10,7 @@ async function load() {
     const tbody = document.querySelector('#lb tbody');
     standings.standings.forEach((s, i) => {
       const tr = document.createElement('tr');
+      tr.style.animationDelay = `${i * 60}ms`;
       tr.innerHTML = `<td class="rank center">${s.place}</td><td class="center">${s.code}</td><td class="center">${s.name}</td><td class="num mono center">${s.league_points}</td><td><div class="bar" style="transition-delay:${i*60}ms" data-w="${s.league_points}"></div></td>`;
       tbody.appendChild(tr);
     });
@@ -23,7 +24,7 @@ async function load() {
     Object.keys(matchups).sort().forEach((m, i) => {
       const cell = document.createElement('div');
       cell.className = 'matchup-cell';
-      cell.style.transitionDelay = (i * 60) + 'ms';
+      cell.style.transitionDelay = (i * 80) + 'ms';
       const counts = matchups[m];
       const codes = Object.keys(counts);
       if (codes.length === 1) {
@@ -37,10 +38,10 @@ async function load() {
         cell.innerHTML = `<strong>${m}</strong><div class="mono">draw</div>`;
       }
       mu.appendChild(cell);
-      requestAnimationFrame(() => { cell.style.opacity = '1'; });
+      requestAnimationFrame(() => { cell.style.opacity = '1'; cell.style.transform = 'translateY(0)'; });
     });
   } catch (e) {
-    document.body.insertAdjacentHTML('beforeend', '<p>Failed to load data.</p>');
+    document.body.insertAdjacentHTML('beforeend', '<p class="error">Failed to load data.</p>');
   }
 }
 load();
