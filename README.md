@@ -113,6 +113,19 @@ Status labels follow the roadmap in [docs/ROADMAP.md](docs/ROADMAP.md): PLANNED,
 
 No battle results exist in this repository yet.
 
+## Project timeline
+
+```mermaid
+timeline
+    title Season 1 timeline
+    2026-12-05 : Baseline commit (62f3d0f)
+    2026-12-05 : Development window 19:45-21:45 UTC
+    2026-12-05 : Freeze 21:45 UTC
+    2026-12-06 : Restart start 19:45 UTC
+    2026-12-06 : Official run 08:17-08:24 UTC
+    2026-12-06 : Verification complete
+```
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Rule changes must be made before development starts or recorded as amendments.
