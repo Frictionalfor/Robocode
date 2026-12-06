@@ -11,9 +11,13 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          persist-credentials: false
+
+      - name: Configure Git for SHA-1
+        run: git config --global protocol.version 2 && git config --global http.version HTTP/1.1
 
       - uses: actions/setup-python@v5
         with:
