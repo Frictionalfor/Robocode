@@ -10,7 +10,7 @@ async function load() {
     const tbody = document.querySelector('#lb tbody');
     standings.standings.forEach((s, i) => {
       const tr = document.createElement('tr');
-      tr.innerHTML = `<td class="rank">${s.place}</td><td>${s.code}</td><td>${s.name}</td><td class="num mono">${s.league_points}</td><td><div class="bar" style="transition-delay:${i*60}ms" data-w="${s.league_points}"></div></td>`;
+      tr.innerHTML = `<td class="rank center">${s.place}</td><td>${s.code}</td><td class="center">${s.name}</td><td class="num mono">${s.league_points}</td><td><div class="bar" style="transition-delay:${i*60}ms" data-w="${s.league_points}"></div></td>`;
       tbody.appendChild(tr);
     });
     requestAnimationFrame(() => {
@@ -20,11 +20,22 @@ async function load() {
       });
     });
     const mu = document.querySelector('#mu');
-    Object.keys(matchups).forEach((m, i) => {
+    Object.keys(matchups).sort().forEach((m, i) => {
       const cell = document.createElement('div');
       cell.className = 'matchup-cell';
       cell.style.transitionDelay = (i * 60) + 'ms';
-      cell.innerHTML = `<strong>${m}</strong><div class="mono">${JSON.stringify(matchups[m])}</div>`;
+      const counts = matchups[m];
+      const codes = Object.keys(counts);
+      if (codes.length === 1) {
+        cell.innerHTML = `<strong>${m}</strong><div class="mono">${codes[0]} ${counts[codes[0]]} – 0</div>`;
+      } else if (codes.length === 2) {
+        const [a, b] = codes;
+        const winner = counts[a] > counts[b] ? a : b;
+        const loser = winner === a ? b : a;
+        cell.innerHTML = `<strong>${m}</strong><div class="mono"><span class="winner">${winner} ${counts[winner]}</span> – ${loser} ${counts[loser]}</div>`;
+      } else {
+        cell.innerHTML = `<strong>${m}</strong><div class="mono">draw</div>`;
+      }
       mu.appendChild(cell);
       requestAnimationFrame(() => { cell.style.opacity = '1'; });
     });

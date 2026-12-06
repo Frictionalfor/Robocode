@@ -23,6 +23,7 @@ h1 { font-weight: 800; letter-spacing: -0.02em; }
 table { width: 100%; border-collapse: collapse; }
 th, td { padding: 0.5rem; border-bottom: 1px solid var(--line); }
 td.num { text-align: right; font-variant-numeric: tabular-nums; }
+td.center { text-align: center; }
 .bar { height: 6px; background: var(--bar); width: 0; transition: width 600ms ease; }
 .matchup { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.75rem; }
 .matchup-cell { border: 1px solid var(--line); padding: 0.75rem; opacity: 0; }
@@ -33,3 +34,4 @@ td.num { text-align: right; font-variant-numeric: tabular-nums; }
   .matchup-cell { opacity: 1; }
   .bar { transition: none; }
 }
+.winner { color: var(--accent); font-weight: 700; }
