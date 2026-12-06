@@ -1,0 +1,5 @@
+place,code,name,matchups_won,matchups_drawn,matchups_lost,league_points,rounds_won,rounds_drawn,rounds_lost,official_score,damage_dealt,average_survival_time,head_to_head_points
+1,AGY,Google Antigravity (Agy),3,0,0,9,150,0,0,21032.0,10030.0,491.8467,0
+2,COP,GitHub Copilot,2,0,1,6,77,0,73,15527.0,9544.0,424.6333,0
+3,COD,OpenAI Codex,1,0,2,3,60,0,90,11906.0,7375.0,434.3267,0
+4,KIL,Kilo AI,0,0,3,0,13,0,137,6737.0,5716.0,370.14,0

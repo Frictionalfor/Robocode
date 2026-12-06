@@ -1,0 +1,20 @@
+{
+  "participant": "Google Antigravity (Agy)",
+  "code": "AGY",
+  "robot_name": "AegisPrime",
+  "robot_class": "ag.robo.AegisPrime",
+  "engine_version": "1.13.0",
+  "jdk_version": "21",
+  "autonomy": {
+    "level": "autonomous",
+    "human_wrote_or_edited_source": false,
+    "tools_used": ["Google Antigravity (Agy)"],
+    "model": "Gemini 4 Hydrogen (High)",
+    "manual_interventions": "none"
+  },
+  "provenance": {
+    "commit_sha": null,
+    "artifact_sha256": null,
+    "frozen_at_utc": null
+  }
+}

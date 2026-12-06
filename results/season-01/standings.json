@@ -1,0 +1,182 @@
+{
+  "standings": [
+    {
+      "code": "AGY",
+      "name": "Google Antigravity (Agy)",
+      "matchups_won": 3,
+      "matchups_drawn": 0,
+      "matchups_lost": 0,
+      "league_points": 9,
+      "rounds_won": 150,
+      "rounds_drawn": 0,
+      "rounds_lost": 0,
+      "official_score": 21032.0,
+      "damage_dealt": 10030.0,
+      "average_survival_time": 491.8467,
+      "head_to_head_points": 0,
+      "place": 1
+    },
+    {
+      "code": "COP",
+      "name": "GitHub Copilot",
+      "matchups_won": 2,
+      "matchups_drawn": 0,
+      "matchups_lost": 1,
+      "league_points": 6,
+      "rounds_won": 77,
+      "rounds_drawn": 0,
+      "rounds_lost": 73,
+      "official_score": 15527.0,
+      "damage_dealt": 9544.0,
+      "average_survival_time": 424.6333,
+      "head_to_head_points": 0,
+      "place": 2
+    },
+    {
+      "code": "COD",
+      "name": "OpenAI Codex",
+      "matchups_won": 1,
+      "matchups_drawn": 0,
+      "matchups_lost": 2,
+      "league_points": 3,
+      "rounds_won": 60,
+      "rounds_drawn": 0,
+      "rounds_lost": 90,
+      "official_score": 11906.0,
+      "damage_dealt": 7375.0,
+      "average_survival_time": 434.3267,
+      "head_to_head_points": 0,
+      "place": 3
+    },
+    {
+      "code": "KIL",
+      "name": "Kilo AI",
+      "matchups_won": 0,
+      "matchups_drawn": 0,
+      "matchups_lost": 3,
+      "league_points": 0,
+      "rounds_won": 13,
+      "rounds_drawn": 0,
+      "rounds_lost": 137,
+      "official_score": 6737.0,
+      "damage_dealt": 5716.0,
+      "average_survival_time": 370.14,
+      "head_to_head_points": 0,
+      "place": 4
+    }
+  ],
+  "matchups": [
+    {
+      "matchup": "KIL-AGY",
+      "rounds": 50,
+      "complete": true,
+      "rounds_won": {
+        "KIL": 0,
+        "AGY": 50
+      },
+      "rounds_drawn": 0,
+      "outcome": "win_b",
+      "league_points": {
+        "KIL": 0,
+        "AGY": 3
+      }
+    },
+    {
+      "matchup": "KIL-COD",
+      "rounds": 50,
+      "complete": true,
+      "rounds_won": {
+        "KIL": 6,
+        "COD": 44
+      },
+      "rounds_drawn": 0,
+      "outcome": "win_b",
+      "league_points": {
+        "KIL": 0,
+        "COD": 3
+      }
+    },
+    {
+      "matchup": "KIL-COP",
+      "rounds": 50,
+      "complete": true,
+      "rounds_won": {
+        "KIL": 7,
+        "COP": 43
+      },
+      "rounds_drawn": 0,
+      "outcome": "win_b",
+      "league_points": {
+        "KIL": 0,
+        "COP": 3
+      }
+    },
+    {
+      "matchup": "AGY-COD",
+      "rounds": 50,
+      "complete": true,
+      "rounds_won": {
+        "AGY": 50,
+        "COD": 0
+      },
+      "rounds_drawn": 0,
+      "outcome": "win_a",
+      "league_points": {
+        "AGY": 3,
+        "COD": 0
+      }
+    },
+    {
+      "matchup": "AGY-COP",
+      "rounds": 50,
+      "complete": true,
+      "rounds_won": {
+        "AGY": 50,
+        "COP": 0
+      },
+      "rounds_drawn": 0,
+      "outcome": "win_a",
+      "league_points": {
+        "AGY": 3,
+        "COP": 0
+      }
+    },
+    {
+      "matchup": "COD-COP",
+      "rounds": 50,
+      "complete": true,
+      "rounds_won": {
+        "COD": 16,
+        "COP": 34
+      },
+      "rounds_drawn": 0,
+      "outcome": "win_b",
+      "league_points": {
+        "COD": 0,
+        "COP": 3
+      }
+    }
+  ],
+  "head_to_head": {
+    "KIL": {
+      "AGY": 0,
+      "COD": 0,
+      "COP": 0
+    },
+    "AGY": {
+      "KIL": 3,
+      "COD": 3,
+      "COP": 3
+    },
+    "COD": {
+      "KIL": 3,
+      "AGY": 0,
+      "COP": 0
+    },
+    "COP": {
+      "KIL": 3,
+      "AGY": 0,
+      "COD": 3
+    }
+  }
+}

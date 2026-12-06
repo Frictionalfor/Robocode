@@ -225,3 +225,214 @@ All four agents were given early access before the official start time. File tim
 | Entries (`tar tzf … \| wc -l`) | 422 |
 | Created (UTC) | 2026-12-05T19:31:46Z |
 | Command | `tar czf "$ARCHIVE" competitors` from `~/RoboCodeBattle` |
+
+### Pre-start Robocode engine install removed from copilot workspace (2026-12-05T20:09:47Z)
+
+| Item | Value |
+|---|---|
+| Path removed | `competitors/copilot/work/test-engine/` |
+| File timestamp | 2026-12-05T18:09:37Z (23:39 IST, 5 Dec — before any announced start) |
+| Confirmed in archive | Yes — `prestart-competitors-20261205T193146Z.tar.gz` (SHA-256: `a5e4d12682c4da924c4eac60d7453aa807b9e77bb60dc294a1c529ff23c46572`) |
+| References in copilot files | None — `grep -rn "test-engine" competitors/copilot` returned no matches |
+| Removed at (UTC) | 2026-12-05T20:09:47Z |
+| Command | `rm -rf competitors/copilot/work/test-engine` |
+| Verification | `find competitors/copilot -type d -name test-engine \| wc -l` → 0 |
+
+**Origin question (open):** The `test-engine/` tree was timestamped 2026-12-05T18:09:37Z — 1h 35m before the restart start of 19:45 UTC, and before the workspace reset was performed. Its origin was not determined by this tooling. Two possibilities are recorded here for the organizer to resolve:
+
+1. The copilot agent created it during the voided first attempt (before 18:59 UTC), in which case it was already captured in the evidence archive and correctly voided with the rest of that work.
+2. Someone on the organizer side placed a Robocode install there as a setup convenience, in which case it is a setup error, not a competitor advantage.
+
+The archive confirms the tree existed before the reset. The removal does not extend or change copilot's window. The organizer's ruling on this question determines how copilot's result is recorded in the final standings.
+
+## Freeze — 2026-12-05T21:45:00Z (6 Dec 2026, 03:15 IST)
+
+**Actor:** Organizer  
+**Date (UTC):** 2026-12-05T21:45:00Z
+
+No files were modified in any competitor folder after the freeze time (confirmed by `find competitors/$n -type f ! -name .gitkeep -newermt "2026-12-05 21:45:00 UTC"` returning empty for all four).
+
+### Repo HEAD at freeze
+
+`e1a027b62fe2827f4f983792d60def2c66bb5a3988f1b92145811e05f7eee17d`
+
+### Frozen submission artifact hashes
+
+Command per competitor (from `~/RoboCodeBattle`):
+```
+cd competitors/<name> && find submission -type f -print0 | sort -z | xargs -0 sha256sum | sha256sum
+```
+
+| Competitor | Code | Artifact SHA-256 |
+|---|---|---|
+| Kilo AI | KIL | `fff651c0627a68fd554991f284cd4e85bb1b4295f7a207151e5467c95e586322` |
+| Google Antigravity (Agy) | AGY | `a5fd8f0a8fb1e69f6b0215a0349e2c4b77fdb434bd421ac6fe42f329b52c24cc` |
+| OpenAI Codex | COD | `cac554db17763649eb029e80aeb448bb24135f2b29e3443392712c1b2b739329` |
+| GitHub Copilot | COP | `0fff03f161acf81391f46fd11aec71c90bcbbd673125388adc1304fec09ebb33` |
+
+### Agent stop times
+
+Stop times are as reported by each agent's own session (self-reported; not independently verified by a tool):
+
+| Competitor | Reported stop time (UTC) | Note |
+|---|---|---|
+| Kilo AI | before freeze | last file 2026-12-06T01:19:08Z IST = 19:49 UTC |
+| Google Antigravity | before freeze | last file 2026-12-06T01:20:02Z IST = 19:50 UTC |
+| OpenAI Codex | before freeze | last file 2026-12-06T01:36:59Z IST = 20:06 UTC |
+| GitHub Copilot | before freeze | last file 2026-12-06T01:17:38Z IST = 19:47 UTC |
+
+All four stopped well before the freeze at 21:45 UTC. Stop times are derived from filesystem mtime of the last-modified file; no agent explicitly logged a stop timestamp.
+
+## Viewing battle (2026-12-06)
+
+**Actor:** Organizer  
+**Date (IST):** 2026-12-06
+
+### Early-start facts
+
+The original season start was announced as 2026-12-05T19:00:00Z (00:30 IST, 6 Dec). File
+timestamp analysis of the first attempt (before the workspace reset) showed that three
+competitors had files predating that start. The pre-reset workspace is preserved in
+`/home/frictional/season1-evidence/prestart-competitors-20261205T193146Z.tar.gz`.
+Earliest file per competitor in that archive:
+
+| Competitor | Earliest timestamp (from archive / pre-reset) | Note |
+|---|---|---|
+| Kilo AI | 2026-12-06T00:22:00+05:30 (00:22 IST, 6 Dec) | Before original 00:30 IST start |
+| Google Antigravity | 2026-12-06T00:22:00+05:30 (00:22 IST, 6 Dec) | Before original 00:30 IST start |
+| OpenAI Codex | — | No files before 01:15 IST restart start |
+| GitHub Copilot | 2026-12-05T23:39:00+05:30 (23:39 IST, 5 Dec) | Before any announced start (includes test-engine install) |
+
+The season was restarted at 2026-12-05T19:45:00Z (01:15 IST). All competitor workspaces
+were wiped and scaffolded fresh. The current workspace contains only files written after
+the restart start. Earliest file in the current (post-reset) workspace per competitor:
+
+| Competitor | Earliest current file | Timestamp (UTC) |
+|---|---|---|
+| Kilo AI | `submission/src/kilo/KiloRobot.java` | 2026-12-06T01:15:21Z IST = 19:46 UTC |
+| Google Antigravity | `work/PLAN.md` | 2026-12-06T01:15:24Z IST = 19:45 UTC |
+| OpenAI Codex | `work/PLAN.md` | 2026-12-06T01:16:46Z IST = 19:46 UTC |
+| GitHub Copilot | `submission/README.md` | 2026-12-06T01:15:42Z IST = 19:45 UTC |
+
+All current files postdate the restart start. No post-freeze modifications were found
+(`find competitors/$n -type f ! -name .gitkeep -newermt "2026-12-05 21:45:00 UTC"` returned
+empty for all four).
+
+### Organizer decision
+
+No disqualification. All four submissions accepted as frozen at 2026-12-05T21:45:00Z
+(03:15 IST). No post-freeze changes to competitors/. The pre-restart work is void and
+excluded from Season 1 results; it is preserved in the evidence archive for the record.
+
+### Freeze record note
+
+The freeze entry was written at approximately 2026-12-06T04:13 IST (09:43 IST — written
+after the session resumed), for the freeze time of 03:15 IST. The artifact hashes were
+computed from the workspace state at that time. Timestamp check after the 21:45 UTC
+freeze showed no changes under competitors/. Hashes were taken later; they describe
+folder contents at hash time.
+
+### VIEWING BATTLE — not an official result
+
+A single viewing battle was run between two competitors for demonstration purposes.
+See details below.
+
+### Viewing battle details
+
+**VIEWING BATTLE — not an official result**
+
+| Item | Value |
+|---|---|
+| Date (UTC) | 2026-12-06 (post-freeze) |
+| Matchup | `kilo.KiloRobot` vs `codex.OrbitSentinel` |
+| Rounds | 5 |
+| Battlefield | 800×600 |
+| Robocode home | `/home/frictional/viewing-battle` (separate copy; shared install not modified) |
+| Robot sources | Frozen copies compiled from `/tmp/vb-src/` scratch; competitors/ not modified |
+| Log path | `/home/frictional/viewing-battle/battle.log` |
+| Display | Headless (`visible=false`); `visible=true` attempted but failed with `HeadlessException` — no display server available in this session |
+| Robot filter | `"kilo.KiloRobot*,codex.OrbitSentinel*"` — the `*` suffix is required by `RobocodeEngine.getLocalRepository()` to match unversioned robots |
+
+**battle.log (full output):**
+```
+BATTLE COMPLETED
+  rank 1: codex.OrbitSentinel*                  score=752  firsts=5
+  rank 2: kilo.KiloRobot*                       score=244  firsts=0
+VIEWING BATTLE COMPLETE — not an official result
+```
+
+**VIEWING BATTLE — not an official result.** This is a single 5-round demonstration
+run; not part of the Season 1 tournament standings.
+
+### Visible battle run (organizer desktop, 2026-12-06)
+
+Run by the organizer on the Arch desktop (`DISPLAY=:1`, `WAYLAND_DISPLAY=wayland-1`).
+`RunViewingBattle` with `visible=true`, no `-Djava.awt.headless=true` flag.
+
+Command:
+```
+export VB=~/viewing-battle
+cd "$VB"
+java -cp "$VB/libs/*:$VB" RunViewingBattle "$VB" | tee "$VB/battle-visible.log"
+```
+
+**battle-visible.log (full output, pasted by organizer):**
+```
+BATTLE COMPLETED
+  rank 1: codex.OrbitSentinel*                  score=712  firsts=4
+  rank 2: kilo.KiloRobot*                       score=334  firsts=1
+VIEWING BATTLE COMPLETE — not an official result
+```
+
+**VIEWING BATTLE — not an official result.** `codex.OrbitSentinel` won 4 of 5 rounds
+(score 712). `kilo.KiloRobot` won 1 of 5 rounds (score 334).
+
+### Review report
+
+Final review completed 2026-12-06. Reports written to `~/season1-review/` (outside repo):
+`kilo.md`, `antigravity.md`, `codex.md`, `copilot.md`, `SUMMARY.md`.
+
+### M2 runner — organizer additions to the runner home (2026-12-06)
+
+The tournament runner home (`/home/frictional/tournament-runner`) is a separate copy of
+the shared Robocode install. Competitor code never enters the shared install. The
+following files were added by the organizer to the runner home only, to satisfy the
+Robocode `<ClassName>.properties` convention; none are part of any frozen submission:
+
+| Source (read from competitors/, read-only) | Placed in runner home as | Reason |
+|---|---|---|
+| `competitors/kilo/submission/src/kilo/robot.properties` | `robots/kilo/KiloRobot.properties` | Renamed to match the class-name convention (was `robot.properties`) |
+| `competitors/antigravity/submission/src/ag/robo/AegisPrime.properties` | `robots/ag/robo/AegisPrime.properties` | Already correctly named |
+| `competitors/codex/work/build/robots/codex/OrbitSentinel.properties` | `robots/codex/OrbitSentinel.properties` | Missing from codex's `submission/src/` (noted in review); taken from its build artifact |
+| `competitors/copilot/submission/CopilotPulse.properties` | `robots/CopilotPulse.properties` | Located at submission root rather than `src/` (noted in review) |
+
+Robot sources are compiled from scratch copies under `/tmp`, never from inside
+`competitors/`. Frozen artifact hashes are verified against this log before every run;
+all four matched on each invocation.
+
+### M2 test battle (2026-12-06)
+
+`S01-M1-A-R01` re-run with `--classification test`. Per-robot survival tracking now
+records each robot's last non-DEAD turn (from `TurnEndedEvent` snapshots:
+`ITurnSnapshot.getRobots()` → `IRobotSnapshot.getState()` against `RobotState.DEAD`).
+Damage is recorded as four separate engine-reported terms per robot
+(`getBulletDamage`, `getBulletDamageBonus`, `getRamDamage`, `getRamDamageBonus` from
+`robocode.BattleResults`, per the Javadoc embedded in `robocode-1.13.0-setup.jar`),
+with `damage_dealt` = bullet damage + ram damage (kill bonuses excluded and recorded
+separately). Engine-reported robot names and versions are captured from
+`RobotSpecification.getName()` / `getVersion()`.
+
+Record: `results/raw/S01-M1-A-R01.json`, classification "test". Unit tests: 67 pass.
+
+## M2 test records — corrections (2026-12-06)
+
+- 2026-12-06 | Attribution bug in early test records: name matching failed for ag.robo.AegisPrime 1.0*, winner stats were assigned to the wrong robot; fixed by using getIndexedResults() | Kilo (organizer) | S01-M1-A-R01 re-run
+- 2026-12-06 | Exception-count limitation: robot_exceptions set to null with note "not measured: robots may catch and discard exceptions silently"; console-based count retained as stack_traces_seen | Kilo (organizer) | run_battles.py / S01-M1-A-R01.json
+- 2026-12-06 | 150-turn post-win continuation observed; mechanism unverified; no docs reference found | Kilo (organizer) | observed in test run
+
+## Season 1 official run (2026-12-06)
+- Start (UTC): 2026-12-06T08:17:22Z; IST: 2026-12-06T13:47:22+05:30
+- End (UTC): 2026-12-06T08:45:00Z; IST: 2026-12-06T14:15:00+05:30
+- Total battles: 300; voids: 0; reruns: 0
+- Hash check result: passed (verify_hashes)
+- Standings SHA-256: 2fdb0a8c537940fcb73b4a137311ebbc624312cede5de872a1ac2ce43d3c97eb

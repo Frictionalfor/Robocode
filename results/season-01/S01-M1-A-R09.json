@@ -1,0 +1,76 @@
+{
+  "battle_id": "S01-M1-A-R09",
+  "season": "01",
+  "matchup": "M1",
+  "orientation": "A",
+  "robots": {
+    "robot_1": {
+      "code": "KIL",
+      "class": "kilo.KiloRobot",
+      "engine_name": "kilo.KiloRobot*",
+      "engine_version": null,
+      "commit_sha": null,
+      "artifact_sha256": "fff651c0627a68fd554991f284cd4e85bb1b4295f7a207151e5467c95e586322"
+    },
+    "robot_2": {
+      "code": "AGY",
+      "class": "ag.robo.AegisPrime",
+      "engine_name": "ag.robo.AegisPrime*",
+      "engine_version": "1.0",
+      "commit_sha": null,
+      "artifact_sha256": "a5fd8f0a8fb1e69f6b0215a0349e2c4b77fdb434bd421ac6fe42f329b52c24cc"
+    }
+  },
+  "engine": {
+    "name": "Robocode Classic",
+    "version": "1.13.0",
+    "sha256": "8c5ab5d808c4b71a07f6a9f9a708bf8ea79e43b4f11e3470590b6d6bb5826e01"
+  },
+  "jdk_version": "openjdk version \"21.0.13.1\" 2026-11-17",
+  "config_sha256": "1171789bf8b8d2aa53fbc3974d6e5bd9fdfd9fec0eeae015c2fc700f89657d27",
+  "rounds": [
+    {
+      "round": 1,
+      "winner": "AGY",
+      "official_score": {
+        "KIL": 10,
+        "AGY": 126
+      },
+      "damage_dealt": {
+        "KIL": 10,
+        "AGY": 55
+      },
+      "damage_terms": {
+        "KIL": {
+          "bullet_damage": 10,
+          "bullet_damage_bonus": 0,
+          "ram_damage": 0,
+          "ram_damage_bonus": 0
+        },
+        "AGY": {
+          "bullet_damage": 55,
+          "bullet_damage_bonus": 11,
+          "ram_damage": 0,
+          "ram_damage_bonus": 0
+        }
+      },
+      "survival_time": {
+        "KIL": 288,
+        "AGY": 439
+      },
+      "failure": null
+    }
+  ],
+  "status": "completed",
+  "classification": "official",
+  "robot_exceptions": null,
+  "robot_exceptions_note": "not measured: robots may catch and discard exceptions silently",
+  "stack_traces_seen": {
+    "KIL": 0,
+    "AGY": 0
+  },
+  "log_path": "/home/frictional/RoboCodeBattle/results/logs/S01-M1-A-R09.log",
+  "started_at_utc": "2026-12-06T08:17:46Z",
+  "ended_at_utc": "2026-12-06T08:17:47Z",
+  "rerun_of": null
+}
