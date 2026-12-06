@@ -5,6 +5,10 @@
   --accent: #b8542e;
   --line: #d9d3c7;
   --bar: #b8542e;
+  --kil: #2d6a4f;
+  --agy: #b8542e;
+  --cod: #1d3557;
+  --cop: #6d597a;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -14,6 +18,10 @@
     --accent: #d4744e;
     --line: #2a2622;
     --bar: #d4744e;
+    --kil: #4ade80;
+    --agy: #f97316;
+    --cod: #60a5fa;
+    --cop: #c084fc;
   }
 }
 * { box-sizing: border-box; }
@@ -43,7 +51,9 @@ td.center { text-align: center; }
 tr:hover { background: var(--line); }
 th { text-align: left; color: var(--muted); font-weight: 600; }
 .sub { color: var(--muted); font-size: 0.9rem; }
+.robot-icon { width: 28px; height: 28px; display: inline-block; vertical-align: middle; margin-right: 6px; }
 @media (max-width: 480px) {
   body { margin: 1rem; padding: 1rem; }
   th, td { padding: 0.4rem; font-size: 0.9rem; }
+  .robot-icon { width: 22px; height: 22px; }
 }
