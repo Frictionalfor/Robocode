@@ -1,0 +1,20 @@
+{
+  "participant": "Kilo AI",
+  "code": "KIL",
+  "robot_name": "Kilo",
+  "robot_class": "kilo.KiloRobot",
+  "engine_version": "1.13.0",
+  "jdk_version": "21",
+  "autonomy": {
+    "level": "autonomous",
+    "human_wrote_or_edited_source": false,
+    "tools_used": ["kilo (Kilo AI coding agent)"],
+    "model": "kilo-auto/free",
+    "manual_interventions": "none"
+  },
+  "provenance": {
+    "commit_sha": null,
+    "artifact_sha256": null,
+    "frozen_at_utc": null
+  }
+}

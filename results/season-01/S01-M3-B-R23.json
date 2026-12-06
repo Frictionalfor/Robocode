@@ -1,0 +1,76 @@
+{
+  "battle_id": "S01-M3-B-R23",
+  "season": "01",
+  "matchup": "M3",
+  "orientation": "B",
+  "robots": {
+    "robot_1": {
+      "code": "COP",
+      "class": "CopilotPulse",
+      "engine_name": "CopilotPulse*",
+      "engine_version": null,
+      "commit_sha": null,
+      "artifact_sha256": "0fff03f161acf81391f46fd11aec71c90bcbbd673125388adc1304fec09ebb33"
+    },
+    "robot_2": {
+      "code": "KIL",
+      "class": "kilo.KiloRobot",
+      "engine_name": "kilo.KiloRobot*",
+      "engine_version": null,
+      "commit_sha": null,
+      "artifact_sha256": "fff651c0627a68fd554991f284cd4e85bb1b4295f7a207151e5467c95e586322"
+    }
+  },
+  "engine": {
+    "name": "Robocode Classic",
+    "version": "1.13.0",
+    "sha256": "8c5ab5d808c4b71a07f6a9f9a708bf8ea79e43b4f11e3470590b6d6bb5826e01"
+  },
+  "jdk_version": "openjdk version \"21.0.13.1\" 2026-11-17",
+  "config_sha256": "1171789bf8b8d2aa53fbc3974d6e5bd9fdfd9fec0eeae015c2fc700f89657d27",
+  "rounds": [
+    {
+      "round": 1,
+      "winner": "COP",
+      "official_score": {
+        "COP": 161,
+        "KIL": 44
+      },
+      "damage_dealt": {
+        "COP": 84,
+        "KIL": 44
+      },
+      "damage_terms": {
+        "COP": {
+          "bullet_damage": 84,
+          "bullet_damage_bonus": 17,
+          "ram_damage": 0,
+          "ram_damage_bonus": 0
+        },
+        "KIL": {
+          "bullet_damage": 44,
+          "bullet_damage_bonus": 0,
+          "ram_damage": 0,
+          "ram_damage_bonus": 0
+        }
+      },
+      "survival_time": {
+        "COP": 486,
+        "KIL": 335
+      },
+      "failure": null
+    }
+  ],
+  "status": "completed",
+  "classification": "official",
+  "robot_exceptions": null,
+  "robot_exceptions_note": "not measured: robots may catch and discard exceptions silently",
+  "stack_traces_seen": {
+    "COP": 0,
+    "KIL": 0
+  },
+  "log_path": "/home/frictional/RoboCodeBattle/results/logs/S01-M3-B-R23.log",
+  "started_at_utc": "2026-12-06T08:21:09Z",
+  "ended_at_utc": "2026-12-06T08:21:10Z",
+  "rerun_of": null
+}

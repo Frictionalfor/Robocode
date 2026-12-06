@@ -28,6 +28,7 @@ __pycache__/
 
 # Generated artifacts (battle records are committed only from the official run)
 results/raw/
+results/logs/
 results/tmp/
 *.replay
 *.zip

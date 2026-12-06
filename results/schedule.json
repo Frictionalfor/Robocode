@@ -1,0 +1,5406 @@
+{
+  "season": "01",
+  "round_count": 300,
+  "battles": [
+    {
+      "battle_id": "S01-M1-A-R01",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 1,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R02",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 2,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R03",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 3,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R04",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 4,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R05",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 5,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R06",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 6,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R07",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 7,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R08",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 8,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R09",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 9,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R10",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 10,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R11",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 11,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R12",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 12,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R13",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 13,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R14",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 14,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R15",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 15,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R16",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 16,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R17",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 17,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R18",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 18,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R19",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 19,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R20",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 20,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R21",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 21,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R22",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 22,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R23",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 23,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R24",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 24,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-A-R25",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "A",
+      "round": 25,
+      "robot_1": "KIL",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R01",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 1,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R02",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 2,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R03",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 3,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R04",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 4,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R05",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 5,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R06",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 6,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R07",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 7,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R08",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 8,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R09",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 9,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R10",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 10,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R11",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 11,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R12",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 12,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R13",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 13,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R14",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 14,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R15",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 15,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R16",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 16,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R17",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 17,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R18",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 18,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R19",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 19,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R20",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 20,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R21",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 21,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R22",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 22,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R23",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 23,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R24",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 24,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M1-B-R25",
+      "season": "01",
+      "matchup": "M1",
+      "participants": [
+        "KIL",
+        "AGY"
+      ],
+      "orientation": "B",
+      "round": 25,
+      "robot_1": "AGY",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R01",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 1,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R02",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 2,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R03",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 3,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R04",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 4,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R05",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 5,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R06",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 6,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R07",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 7,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R08",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 8,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R09",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 9,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R10",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 10,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R11",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 11,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R12",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 12,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R13",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 13,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R14",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 14,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R15",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 15,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R16",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 16,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R17",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 17,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R18",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 18,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R19",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 19,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R20",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 20,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R21",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 21,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R22",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 22,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R23",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 23,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R24",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 24,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-A-R25",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 25,
+      "robot_1": "KIL",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R01",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 1,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R02",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 2,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R03",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 3,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R04",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 4,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R05",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 5,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R06",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 6,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R07",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 7,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R08",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 8,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R09",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 9,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R10",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 10,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R11",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 11,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R12",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 12,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R13",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 13,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R14",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 14,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R15",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 15,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R16",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 16,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R17",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 17,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R18",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 18,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R19",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 19,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R20",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 20,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R21",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 21,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R22",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 22,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R23",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 23,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R24",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 24,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M2-B-R25",
+      "season": "01",
+      "matchup": "M2",
+      "participants": [
+        "KIL",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 25,
+      "robot_1": "COD",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R01",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 1,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R02",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 2,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R03",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 3,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R04",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 4,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R05",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 5,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R06",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 6,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R07",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 7,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R08",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 8,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R09",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 9,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R10",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 10,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R11",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 11,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R12",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 12,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R13",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 13,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R14",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 14,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R15",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 15,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R16",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 16,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R17",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 17,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R18",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 18,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R19",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 19,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R20",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 20,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R21",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 21,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R22",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 22,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R23",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 23,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R24",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 24,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-A-R25",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 25,
+      "robot_1": "KIL",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R01",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 1,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R02",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 2,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R03",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 3,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R04",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 4,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R05",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 5,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R06",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 6,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R07",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 7,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R08",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 8,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R09",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 9,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R10",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 10,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R11",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 11,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R12",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 12,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R13",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 13,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R14",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 14,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R15",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 15,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R16",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 16,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R17",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 17,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R18",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 18,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R19",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 19,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R20",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 20,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R21",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 21,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R22",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 22,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R23",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 23,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R24",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 24,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M3-B-R25",
+      "season": "01",
+      "matchup": "M3",
+      "participants": [
+        "KIL",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 25,
+      "robot_1": "COP",
+      "robot_2": "KIL",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R01",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 1,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R02",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 2,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R03",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 3,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R04",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 4,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R05",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 5,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R06",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 6,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R07",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 7,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R08",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 8,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R09",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 9,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R10",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 10,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R11",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 11,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R12",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 12,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R13",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 13,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R14",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 14,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R15",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 15,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R16",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 16,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R17",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 17,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R18",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 18,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R19",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 19,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R20",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 20,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R21",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 21,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R22",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 22,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R23",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 23,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R24",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 24,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-A-R25",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "A",
+      "round": 25,
+      "robot_1": "AGY",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R01",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 1,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R02",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 2,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R03",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 3,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R04",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 4,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R05",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 5,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R06",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 6,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R07",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 7,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R08",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 8,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R09",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 9,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R10",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 10,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R11",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 11,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R12",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 12,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R13",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 13,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R14",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 14,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R15",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 15,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R16",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 16,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R17",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 17,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R18",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 18,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R19",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 19,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R20",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 20,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R21",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 21,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R22",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 22,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R23",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 23,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R24",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 24,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M4-B-R25",
+      "season": "01",
+      "matchup": "M4",
+      "participants": [
+        "AGY",
+        "COD"
+      ],
+      "orientation": "B",
+      "round": 25,
+      "robot_1": "COD",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R01",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 1,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R02",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 2,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R03",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 3,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R04",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 4,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R05",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 5,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R06",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 6,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R07",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 7,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R08",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 8,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R09",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 9,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R10",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 10,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R11",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 11,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R12",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 12,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R13",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 13,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R14",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 14,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R15",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 15,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R16",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 16,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R17",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 17,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R18",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 18,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R19",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 19,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R20",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 20,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R21",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 21,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R22",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 22,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R23",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 23,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R24",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 24,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-A-R25",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 25,
+      "robot_1": "AGY",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R01",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 1,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R02",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 2,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R03",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 3,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R04",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 4,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R05",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 5,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R06",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 6,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R07",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 7,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R08",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 8,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R09",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 9,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R10",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 10,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R11",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 11,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R12",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 12,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R13",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 13,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R14",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 14,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R15",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 15,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R16",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 16,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R17",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 17,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R18",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 18,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R19",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 19,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R20",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 20,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R21",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 21,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R22",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 22,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R23",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 23,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R24",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 24,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M5-B-R25",
+      "season": "01",
+      "matchup": "M5",
+      "participants": [
+        "AGY",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 25,
+      "robot_1": "COP",
+      "robot_2": "AGY",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R01",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 1,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R02",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 2,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R03",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 3,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R04",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 4,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R05",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 5,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R06",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 6,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R07",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 7,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R08",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 8,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R09",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 9,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R10",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 10,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R11",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 11,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R12",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 12,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R13",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 13,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R14",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 14,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R15",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 15,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R16",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 16,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R17",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 17,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R18",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 18,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R19",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 19,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R20",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 20,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R21",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 21,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R22",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 22,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R23",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 23,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R24",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 24,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-A-R25",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "A",
+      "round": 25,
+      "robot_1": "COD",
+      "robot_2": "COP",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R01",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 1,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R02",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 2,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R03",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 3,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R04",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 4,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R05",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 5,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R06",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 6,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R07",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 7,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R08",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 8,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R09",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 9,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R10",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 10,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R11",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 11,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R12",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 12,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R13",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 13,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R14",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 14,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R15",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 15,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R16",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 16,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R17",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 17,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R18",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 18,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R19",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 19,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R20",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 20,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R21",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 21,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R22",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 22,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R23",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 23,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R24",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 24,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    },
+    {
+      "battle_id": "S01-M6-B-R25",
+      "season": "01",
+      "matchup": "M6",
+      "participants": [
+        "COD",
+        "COP"
+      ],
+      "orientation": "B",
+      "round": 25,
+      "robot_1": "COP",
+      "robot_2": "COD",
+      "battlefield": {
+        "width": 800,
+        "height": 600
+      },
+      "seed": null
+    }
+  ]
+}
