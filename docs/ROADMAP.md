@@ -8,7 +8,7 @@ A milestone is OFFICIAL only after the organizer records it as complete in `resu
 | M0 | Environment and engine compatibility verification | PLANNED | Engine release, checksum, JDK, and Control API signatures recorded and verified |
 | M1 | Sample robot and successful local battle | PLANNED | Sample compiles and runs a battle; output saved |
 | M2 | Tournament runner using the verified Control API | PLANNED | Runs one battle from a spec and writes a valid battle record; runs under the isolation controls |
-| M3 | Submission validator and result parser | IMPLEMENTED, TESTED (validator and schedule); PLANNED (result parser against real engine output) | Unit tests pass; parser tested on real engine output |
+| M3 | Submission validator and result parser | TESTED | Unit tests pass; parser tested on real engine output (300 records, 6 matchups, 50 rounds each) |
 | M4 | Agent workspace setup and fairness verification | PLANNED | Four isolated workspaces created; fairness checklist complete |
 | M5 | Full Season 1 tournament | PLANNED | 300 battle records, standings, frozen hashes, published audit log |
 | M6 | Dashboard and historical statistics | PLANNED | Dashboard reads `results/`; no hard-coded numbers |

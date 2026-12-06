@@ -139,3 +139,21 @@ class LeagueTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OfficialRunTests(unittest.TestCase):
+    def test_official_run_records(self):
+        repo = Path(__file__).resolve().parents[2]
+        rec_dir = repo / "results" / "season-01"
+        records = [json.loads(p.read_text()) for p in rec_dir.glob("S01-*.json")]
+        self.assertEqual(len(records), 300)
+        matchups = set(r["matchup"] for r in records)
+        self.assertEqual(len(matchups), 6)
+        for m in matchups:
+            mrecs = [r for r in records if r["matchup"] == m]
+            self.assertEqual(len(mrecs), 50)
+        self.assertTrue(all(len(r["rounds"]) == 1 for r in records))
+        cfg = json.loads((repo/"config"/"season-01.json").read_text())
+        from arena.scoring.league import compute_standings
+        result = compute_standings(records, cfg, 50)
+        self.assertEqual(len(result["standings"]), 4)
