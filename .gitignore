@@ -13,10 +13,12 @@ battles/
 !army/battles/
 !army/battles/*.battle
 army/bin/
+army/bin-tools/
 army/dist/
 army/libs/
 scripts/run_gauntlet
 scripts/launch_battle
+scripts/breed_bot
 scripts/test_army_tools
 .robocode/
 *.bat.bak

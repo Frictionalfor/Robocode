@@ -1,0 +1,8 @@
+# King of the Hill Zone Control Battle
+robocode.battleField.width=1000
+robocode.battleField.height=800
+robocode.battle.numRounds=5
+robocode.battle.gunCoolingRate=0.1
+robocode.battle.rules.inactivityTime=450
+robocode.battle.hideEnemyNames=false
+robocode.battle.selectedRobots=army.prime.SwanandPrime*,army.gene.SwanandGeneBot*,army.duel.ChronoMatcher*,army.corps.JuggernautHeavy*

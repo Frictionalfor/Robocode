@@ -55,7 +55,9 @@ jobs:
         run: python3 -m unittest discover -s arena/tests -t . -v
 
       - name: Build and test C army tools
-        run: make -C scripts all test
+        run: |
+          make -C scripts all test
+          ./scripts/breed_bot --dry-run --generations 3 --pop 4 --out-genome "${{ runner.temp }}/test_genome.txt"
 
       - name: Generate and verify 300-round schedule
         run: |
@@ -194,6 +196,8 @@ jobs:
           - vip_assassination
           - evo_duel
           - specialists_showcase
+          - swanand_prime_duel
+          - koth_zone_control
     steps:
       - name: Checkout repository
         run: |
@@ -321,3 +325,76 @@ jobs:
             army/dist/army-tanks.jar
             army/battles/*.battle
             dashboard/army-standings.json
+
+  replay-and-koth:
+    name: Replay Capture & King of the Hill
+    runs-on: ubuntu-latest
+    needs: build-army-bots
+    steps:
+      - name: Checkout repository
+        run: |
+          BRANCH="${{ github.head_ref || github.ref_name }}"
+          git clone --depth=1 --branch "$BRANCH" "https://github.com/${{ github.repository }}.git" .
+
+      - name: Set up JDK 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Restore or download Robocode ${{ env.ROBOCODE_VERSION }}
+        id: cache-robocode
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/robocode-setup.jar
+          key: robocode-setup-${{ env.ROBOCODE_VERSION }}
+
+      - name: Download Robocode if cache miss
+        if: steps.cache-robocode.outputs.cache-hit != 'true'
+        run: curl -fsSL -o "${{ runner.temp }}/robocode-setup.jar" "${{ env.ROBOCODE_URL }}"
+
+      - name: Download compiled army artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: army-tanks-build
+          path: army/
+
+      - name: Run ReplayCapture & KingOfTheHillRunner
+        run: |
+          mkdir -p "${{ runner.temp }}/robocode" "${{ runner.temp }}/tools-bin"
+          unzip -q "${{ runner.temp }}/robocode-setup.jar" -d "${{ runner.temp }}/robocode"
+          rm -f "${{ runner.temp }}/robocode/robots/robot.database"
+          mkdir -p "${{ runner.temp }}/robocode/robots/army"
+          for pkg in army/bin/army/*; do
+            if [ -d "$pkg" ] && [ "$(basename "$pkg")" != "test" ]; then
+              cp -r "$pkg" "${{ runner.temp }}/robocode/robots/army/"
+            fi
+          done
+          javac --release 8 -cp "${{ runner.temp }}/robocode/libs/robocode.jar" \
+            -d "${{ runner.temp }}/tools-bin" army/tools/*.java
+          java -Xmx512M --add-opens=java.base/sun.net.www.protocol.jar=ALL-UNNAMED \
+            --add-opens=java.base/java.lang.reflect=ALL-UNNAMED \
+            -cp "${{ runner.temp }}/robocode/libs/*:${{ runner.temp }}/tools-bin" \
+            ReplayCapture "${{ runner.temp }}/robocode" \
+            "army.prime.SwanandPrime*,army.duel.ChronoMatcher*" \
+            dashboard/replay-data.json 1
+          java -Xmx512M --add-opens=java.base/sun.net.www.protocol.jar=ALL-UNNAMED \
+            --add-opens=java.base/java.lang.reflect=ALL-UNNAMED \
+            -cp "${{ runner.temp }}/robocode/libs/*:${{ runner.temp }}/tools-bin" \
+            KingOfTheHillRunner "${{ runner.temp }}/robocode" \
+            "army.prime.SwanandPrime*,army.gene.SwanandGeneBot*,army.duel.ChronoMatcher*,army.corps.JuggernautHeavy*" \
+            dashboard/koth-standings.json 3
+          {
+            echo "### King of the Hill Zone Control"
+            echo '```json'
+            cat dashboard/koth-standings.json
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload Replay & KOTH artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: replay-and-koth-artifacts
+          path: |
+            dashboard/replay-data.json
+            dashboard/koth-standings.json
