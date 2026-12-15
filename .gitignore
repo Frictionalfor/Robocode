@@ -10,6 +10,11 @@ out/
 # Robocode runtime output
 robots/
 battles/
+!army/battles/
+!army/battles/*.battle
+army/bin/
+army/dist/
+army/libs/
 .robocode/
 *.bat.bak
 

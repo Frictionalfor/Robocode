@@ -1,0 +1,4 @@
+team.members=army.formation.PincerCaptain,army.formation.PincerTrooper,army.formation.PincerTrooper,army.formation.PincerTrooper,army.formation.PincerTrooper
+team.author.name=ArmyBuilder
+team.version=1.0
+team.description=5-tank Pincer flanking formation led by PincerCaptain.

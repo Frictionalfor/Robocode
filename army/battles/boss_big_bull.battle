@@ -1,0 +1,8 @@
+# 5v1 Boss Battle: 5-Tank HunterPack Team vs The Big Bull!
+robocode.battleField.width=1200
+robocode.battleField.height=900
+robocode.battle.numRounds=10
+robocode.battle.gunCoolingRate=0.1
+robocode.battle.rules.inactivityTime=450
+robocode.battle.hideEnemyNames=false
+robocode.battle.selectedRobots=army.boss.HunterPack*,army.boss.BigBull*
