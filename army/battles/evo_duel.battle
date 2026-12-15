@@ -1,0 +1,8 @@
+# EvoTank Learning Arena: EvoTank vs Classic & Army Challengers
+robocode.battleField.width=900
+robocode.battleField.height=700
+robocode.battle.numRounds=10
+robocode.battle.gunCoolingRate=0.1
+robocode.battle.rules.inactivityTime=450
+robocode.battle.hideEnemyNames=false
+robocode.battle.selectedRobots=army.evo.EvoTank*,army.duel.ChronoMatcher*,sample.Walls,sample.SpinBot

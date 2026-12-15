@@ -1,0 +1,4 @@
+team.members=army.teama.BlueSniper,army.teama.BlueRusher,army.teama.BlueRusher,army.teama.BlueHeavy,army.teama.BlueBomber
+team.author.name=ArmyBuilder
+team.version=1.0
+team.description=Team A (Blue): 1 Sniper, 2 Rushers, 1 Heavy, 1 Bomber with zero friendly-fire guard.

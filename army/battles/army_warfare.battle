@@ -1,0 +1,8 @@
+# Robocode Army Battle: All 16 Tanks Free-For-All!
+robocode.battleField.width=1000
+robocode.battleField.height=800
+robocode.battle.numRounds=10
+robocode.battle.gunCoolingRate=0.1
+robocode.battle.rules.inactivityTime=450
+robocode.battle.hideEnemyNames=false
+robocode.battle.selectedRobots=army.corps.ReconScout*,army.corps.ArtillerySniper*,army.corps.JuggernautHeavy*,army.corps.FlankerInterceptor*,army.corps.FieldCommander*,army.crazy.KamikazeBerserker*,army.crazy.ChaosTwister*,army.crazy.WallPhantom*,army.crazy.BulletHellSprayer*,army.crazy.VampireLeech*,army.squad.CommanderLead*,army.squad.EscortVanguard*,army.duel.ApexWaveSurfer*,army.duel.ChronoMatcher*,army.duel.AntiGravityHawk*

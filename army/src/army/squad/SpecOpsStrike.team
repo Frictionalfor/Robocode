@@ -1,0 +1,4 @@
+team.members=army.squad.CommanderLead,army.corps.ReconScout,army.corps.ArtillerySniper,army.squad.AssaultDroid,army.squad.AssaultDroid
+team.author.name=ArmyBuilder
+team.version=1.0
+team.description=Mixed strike force combining ReconScout, ArtillerySniper, CommanderLead, and two AssaultDroids.

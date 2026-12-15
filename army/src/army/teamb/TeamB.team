@@ -1,0 +1,4 @@
+team.members=army.teamb.RedSniper,army.teamb.RedRusher,army.teamb.RedRusher,army.teamb.RedHeavy,army.teamb.RedBomber
+team.author.name=ArmyBuilder
+team.version=1.0
+team.description=Team B (Red): 1 Sniper, 2 Rushers, 1 Heavy, 1 Bomber with zero friendly-fire guard.

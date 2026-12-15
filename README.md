@@ -54,6 +54,7 @@ robocode-ai-championship/
 ├── config/        season-01.json (single source of tournament configuration)
 ├── templates/     submission.json and battle-record.json schemas/examples
 ├── arena/         Tournament code: controller, validator, scoring, tests
+├── army/          Swanand (Frictionalfor) multi-division tank army, teams, boss, and battle presets
 ├── competitors/   One workspace per agent (empty until the season starts)
 ├── results/       Generated battle records and standings (README only until a run exists)
 ├── dashboard/     Placeholder for the planned web dashboard (M6)
@@ -137,6 +138,18 @@ xychart-beta
     y-axis "League points" 0 --> 10
     bar [9, 6, 3, 0]
 ```
+
+## Custom Army Robots by Swanand (`Frictionalfor`)
+
+All custom Classic Robocode tanks, coordinated `.team` squads, Raid Boss, VIP Escort mode, `EvoTank`, and specialist archetypes created by **Swanand (`Frictionalfor`)** live under [`army/`](army/README.md):
+
+- **Roster & Architecture Guide:** [docs/ARMY_ROSTER.md](docs/ARMY_ROSTER.md)
+- **Java Source Packages:** [`army/src/army/`](army/src/army/core/ArmyBotBase.java) (`core`, `corps`, `crazy`, `duel`, `squad`, `war`, `teama`, `teamb`, `boss`, `formation`, `vip`, `evo`, `special`)
+- **Battle Presets:** [`army/battles/`](army/battles/army_warfare.battle) (`army_warfare.battle`, `team_a_vs_team_b.battle`, `boss_big_bull.battle`, `phalanx_vs_pincer.battle`, `vip_assassination.battle`, `evo_duel.battle`, `specialists_showcase.battle`, and more)
+- **Build & Deploy to Flatpak Robocode:**
+  ```bash
+  cd army && ./build.sh --deploy
+  ```
 
 ## Contributing
 

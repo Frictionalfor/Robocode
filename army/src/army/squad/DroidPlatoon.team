@@ -1,0 +1,4 @@
+team.members=army.squad.CommanderLead,army.squad.EscortVanguard,army.squad.AssaultDroid,army.squad.AssaultDroid,army.squad.AssaultDroid
+team.author.name=ArmyBuilder
+team.version=1.0
+team.description=Coordinated 5-tank armored droid platoon with Commander telemetry and Escort screen.

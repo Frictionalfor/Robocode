@@ -1,0 +1,4 @@
+team.members=army.vip.VipConvoy,army.vip.VipGuard,army.vip.VipGuard,army.vip.VipGuard,army.vip.VipGuard
+team.author.name=ArmyBuilder
+team.version=1.0
+team.description=Protect-the-VIP Escort Team: 1 slow VipConvoy defended by 4 bodyguard VipGuards.
