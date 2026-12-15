@@ -1,0 +1,215 @@
+name: Advanced Robocode CI
+
+on:
+  push:
+    branches:
+      - main
+      - "feat/**"
+      - "ci/**"
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      smoke_rounds:
+        description: "Number of rounds per headless smoke battle"
+        required: false
+        default: "3"
+        type: string
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  ROBOCODE_VERSION: "1.13.0"
+  ROBOCODE_URL: "https://github.com/robo-code/robocode/releases/download/v1.13.0/robocode-1.13.0-setup.jar"
+
+jobs:
+  validate-and-test:
+    name: Docs, JSON & Arena Unit Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        run: |
+          BRANCH="${{ github.head_ref || github.ref_name }}"
+          git clone --depth=1 --branch "$BRANCH" "https://github.com/${{ github.repository }}.git" .
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate JSON schemas and records
+        run: python3 scripts/validate_json.py
+
+      - name: Check required documents and Markdown links
+        run: python3 scripts/check_docs.py
+
+      - name: Run arena unit test suite
+        run: python3 -m unittest discover -s arena/tests -t . -v
+
+      - name: Generate and verify 300-round schedule
+        run: |
+          python3 arena/controller/schedule.py --config config/season-01.json --out "${{ runner.temp }}/schedule.json"
+          ls -lh "${{ runner.temp }}/schedule.json"
+
+      - name: Upload generated schedule artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: season-01-schedule
+          path: ${{ runner.temp }}/schedule.json
+
+  submission-security-screen:
+    name: Competitor Submission Screening
+    runs-on: ubuntu-latest
+    needs: validate-and-test
+    steps:
+      - name: Checkout repository
+        run: |
+          BRANCH="${{ github.head_ref || github.ref_name }}"
+          git clone --depth=1 --branch "$BRANCH" "https://github.com/${{ github.repository }}.git" .
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Screen all competitor submissions
+        run: |
+          echo "### Competitor Submission Screening" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Competitor | Result |" >> "$GITHUB_STEP_SUMMARY"
+          echo "|---|---|" >> "$GITHUB_STEP_SUMMARY"
+          for sub in competitors/*/submission; do
+            name="$(basename "$(dirname "$sub")")"
+            out="$(python3 arena/validator/validate_submission.py "$sub")"
+            echo "$name: $out"
+            echo "| \`$name\` | \`$out\` |" >> "$GITHUB_STEP_SUMMARY"
+          done
+
+  build-army-bots:
+    name: Build Army Robots & CoreMathTest
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        run: |
+          BRANCH="${{ github.head_ref || github.ref_name }}"
+          git clone --depth=1 --branch "$BRANCH" "https://github.com/${{ github.repository }}.git" .
+
+      - name: Set up JDK 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Cache Robocode setup archive
+        id: cache-robocode
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/robocode-setup.jar
+          key: robocode-setup-${{ env.ROBOCODE_VERSION }}
+
+      - name: Download Robocode ${{ env.ROBOCODE_VERSION }}
+        if: steps.cache-robocode.outputs.cache-hit != 'true'
+        run: curl -fsSL -o "${{ runner.temp }}/robocode-setup.jar" "${{ env.ROBOCODE_URL }}"
+
+      - name: Extract Robocode runtime
+        run: |
+          mkdir -p "${{ runner.temp }}/robocode"
+          unzip -q "${{ runner.temp }}/robocode-setup.jar" -d "${{ runner.temp }}/robocode"
+
+      - name: Compile 54 Java files & run CoreMathTest
+        env:
+          ROBOCODE_JAR: "${{ runner.temp }}/robocode/libs/robocode.jar"
+        run: |
+          cd army
+          chmod +x build.sh
+          ./build.sh
+
+      - name: Upload compiled army JAR and classes
+        uses: actions/upload-artifact@v4
+        with:
+          name: army-tanks-build
+          path: |
+            army/dist/army-tanks.jar
+            army/bin/
+
+  headless-smoke-battles:
+    name: Smoke Battle (${{ matrix.battle }})
+    runs-on: ubuntu-latest
+    needs: build-army-bots
+    strategy:
+      fail-fast: false
+      matrix:
+        battle:
+          - team_a_vs_team_b
+          - boss_big_bull
+          - phalanx_vs_pincer
+          - vip_assassination
+          - evo_duel
+          - specialists_showcase
+    steps:
+      - name: Checkout repository
+        run: |
+          BRANCH="${{ github.head_ref || github.ref_name }}"
+          git clone --depth=1 --branch "$BRANCH" "https://github.com/${{ github.repository }}.git" .
+
+      - name: Set up JDK 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Download or restore Robocode ${{ env.ROBOCODE_VERSION }}
+        id: cache-robocode
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/robocode-setup.jar
+          key: robocode-setup-${{ env.ROBOCODE_VERSION }}
+
+      - name: Download Robocode if cache miss
+        if: steps.cache-robocode.outputs.cache-hit != 'true'
+        run: curl -fsSL -o "${{ runner.temp }}/robocode-setup.jar" "${{ env.ROBOCODE_URL }}"
+
+      - name: Download compiled army artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: army-tanks-build
+          path: army/
+
+      - name: Prepare Robocode runtime & deploy army bots
+        run: |
+          mkdir -p "${{ runner.temp }}/robocode"
+          unzip -q "${{ runner.temp }}/robocode-setup.jar" -d "${{ runner.temp }}/robocode"
+          rm -f "${{ runner.temp }}/robocode/robots/robot.database"
+          mkdir -p "${{ runner.temp }}/robocode/robots/army"
+          for pkg in army/bin/army/*; do
+            if [ -d "$pkg" ] && [ "$(basename "$pkg")" != "test" ]; then
+              cp -r "$pkg" "${{ runner.temp }}/robocode/robots/army/"
+            fi
+          done
+          ROUNDS="${{ inputs.smoke_rounds || '3' }}"
+          sed "s/^robocode.battle.numRounds=.*/robocode.battle.numRounds=${ROUNDS}/" \
+            "army/battles/${{ matrix.battle }}.battle" > "${{ runner.temp }}/robocode/battles/${{ matrix.battle }}.battle"
+
+      - name: Run headless Robocode battle
+        run: |
+          cd "${{ runner.temp }}/robocode"
+          chmod +x *.sh
+          ./robocode.sh -nodisplay -battle "battles/${{ matrix.battle }}.battle" -results "${{ runner.temp }}/results.txt"
+          cat "${{ runner.temp }}/results.txt"
+          {
+            echo "### ${{ matrix.battle }}"
+            echo '```text'
+            cat "${{ runner.temp }}/results.txt"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload battle results
+        uses: actions/upload-artifact@v4
+        with:
+          name: results-${{ matrix.battle }}
+          path: ${{ runner.temp }}/results.txt
