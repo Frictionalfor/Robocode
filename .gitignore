@@ -15,6 +15,9 @@ battles/
 army/bin/
 army/dist/
 army/libs/
+scripts/run_gauntlet
+scripts/launch_battle
+scripts/test_army_tools
 .robocode/
 *.bat.bak
 
