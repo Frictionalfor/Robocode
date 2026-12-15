@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robocode Replay & Heat-Map Analyzer</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .controls { display: flex; gap: 0.75rem; align-items: center; margin: 1rem 0; flex-wrap: wrap; }
+  canvas { border: 1px solid #334155; background: #0b1120; border-radius: 8px; max-width: 100%; }
+  button { padding: 0.45rem 0.9rem; border-radius: 6px; border: 1px solid #475569; background: #1e293b; color: #f8fafc; cursor: pointer; }
+  button:hover { background: #334155; }
+  #scrubber { flex: 1; min-width: 220px; }
+</style>
+</head>
+<body>
+<h1>Battle Replay & Combat Heat-Map Analyzer</h1>
+<p class="sub"><a href="index.html">Back to Championship Dashboard</a> · Powered by <code>army/tools/ReplayCapture.java</code></p>
+<div class="controls">
+  <button id="playBtn">Play</button>
+  <button id="heatBtn">Heat-Map: ON</button>
+  <input id="scrubber" type="range" min="0" max="0" value="0">
+  <span id="tickLabel" class="mono">Tick: 0</span>
+</div>
+<canvas id="arena" width="1000" height="800"></canvas>
+<script src="replay.js"></script>
+</body>
+</html>

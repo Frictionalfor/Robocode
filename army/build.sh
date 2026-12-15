@@ -58,6 +58,18 @@ echo "Compiled ${#JAVA_FILES[@]} Java files into $BIN_DIR"
 # Run core math & serialization unit tests
 java -cp "$BIN_DIR:$ROBOCODE_JAR_PATH" army.test.CoreMathTest
 
+# Compile host-side RobocodeEngine tools (ReplayCapture, KingOfTheHillRunner)
+if [[ -d "$ROOT_DIR/tools" ]]; then
+    TOOLS_BIN="$ROOT_DIR/bin-tools"
+    rm -rf "$TOOLS_BIN"
+    mkdir -p "$TOOLS_BIN"
+    mapfile -t TOOL_FILES < <(find "$ROOT_DIR/tools" -name '*.java' | sort)
+    if [[ ${#TOOL_FILES[@]} -gt 0 ]]; then
+        javac --release 8 -cp "$ROBOCODE_JAR_PATH" -d "$TOOLS_BIN" "${TOOL_FILES[@]}"
+        echo "Compiled ${#TOOL_FILES[@]} host tool(s) into $TOOLS_BIN"
+    fi
+fi
+
 # Package distributable jar
 mkdir -p "$DIST_DIR"
 jar cf "$DIST_DIR/army-tanks.jar" -C "$BIN_DIR" .
