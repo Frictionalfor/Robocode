@@ -54,6 +54,9 @@ jobs:
       - name: Run arena unit test suite
         run: python3 -m unittest discover -s arena/tests -t . -v
 
+      - name: Build and test C army tools
+        run: make -C scripts all test
+
       - name: Generate and verify 300-round schedule
         run: |
           python3 arena/controller/schedule.py --config config/season-01.json --out "${{ runner.temp }}/schedule.json"
@@ -292,13 +295,14 @@ jobs:
           name: army-tanks-build
           path: army/
 
-      - name: Run Army vs Season 1 Champions Gauntlet
+      - name: Run Army vs Season 1 Champions Gauntlet (C runner)
         run: |
           mkdir -p "${{ runner.temp }}/robocode"
           unzip -q "${{ runner.temp }}/robocode-setup.jar" -d "${{ runner.temp }}/robocode"
           chmod +x "${{ runner.temp }}/robocode/"*.sh
+          gcc -std=c11 -O2 -Wall -Wextra -Werror -o "${{ runner.temp }}/run_gauntlet" scripts/run_gauntlet.c
           ROUNDS="${{ inputs.smoke_rounds || '5' }}"
-          python3 scripts/run_gauntlet.py \
+          "${{ runner.temp }}/run_gauntlet" \
             --robocode-home "${{ runner.temp }}/robocode" \
             --rounds "$ROUNDS" \
             --out dashboard/army-standings.json
