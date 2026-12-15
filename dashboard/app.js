@@ -72,5 +72,28 @@ async function load() {
   } catch (e) {
     document.body.insertAdjacentHTML('beforeend', '<p class="error">Failed to load data.</p>');
   }
+
+  try {
+    const aRes = await fetch('army-standings.json');
+    if (aRes.ok) {
+      const armyData = await aRes.json();
+      const meta = document.querySelector('#army-meta');
+      if (meta) {
+        meta.textContent = `${armyData.battle} · ${armyData.rounds} rounds · ${armyData.generated_at_utc}`;
+      }
+      const armyBody = document.querySelector('#army-lb tbody');
+      const maxArmy = Math.max(...armyData.standings.map(r => r.total_score), 1);
+      armyData.standings.forEach((r, idx) => {
+        const tr = document.createElement('tr');
+        tr.style.animationDelay = `${idx * 45}ms`;
+        const pct = Math.round((r.total_score / maxArmy) * 100);
+        tr.innerHTML = `<td class="rank center">${r.rank}</td><td class="mono">${r.robot}</td><td class="num mono center">${r.total_score} (${r.score_pct}%)</td><td class="num mono center">${r.firsts}</td><td class="num mono center">${r.bullet_dmg}</td><td><div class="bar" style="width:${pct}%"></div></td>`;
+        armyBody.appendChild(tr);
+      });
+    }
+  } catch (_) {
+    const meta = document.querySelector('#army-meta');
+    if (meta) meta.textContent = 'Run scripts/run_gauntlet.py or CI to populate gauntlet standings.';
+  }
 }
 load();

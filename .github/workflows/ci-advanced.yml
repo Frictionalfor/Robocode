@@ -9,6 +9,8 @@ on:
   pull_request:
     branches:
       - main
+  schedule:
+    - cron: "0 2 * * *"
   workflow_dispatch:
     inputs:
       smoke_rounds:
@@ -89,6 +91,44 @@ jobs:
             echo "$name: $out"
             echo "| \`$name\` | \`$out\` |" >> "$GITHUB_STEP_SUMMARY"
           done
+
+  java-lint-and-security:
+    name: Army Java Lint & Security Gate
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        run: |
+          BRANCH="${{ github.head_ref || github.ref_name }}"
+          git clone --depth=1 --branch "$BRANCH" "https://github.com/${{ github.repository }}.git" .
+
+      - name: Set up JDK 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Cache Robocode setup archive
+        id: cache-robocode
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/robocode-setup.jar
+          key: robocode-setup-${{ env.ROBOCODE_VERSION }}
+
+      - name: Download Robocode ${{ env.ROBOCODE_VERSION }}
+        if: steps.cache-robocode.outputs.cache-hit != 'true'
+        run: curl -fsSL -o "${{ runner.temp }}/robocode-setup.jar" "${{ env.ROBOCODE_URL }}"
+
+      - name: Strict javac -Xlint check & static security scan
+        run: |
+          mkdir -p "${{ runner.temp }}/robocode" "${{ runner.temp }}/lint-bin"
+          unzip -q "${{ runner.temp }}/robocode-setup.jar" -d "${{ runner.temp }}/robocode"
+          mapfile -t JAVA_FILES < <(find army/src -name '*.java' | sort)
+          javac --release 8 -Xlint:all,-options -cp "${{ runner.temp }}/robocode/libs/robocode.jar" -d "${{ runner.temp }}/lint-bin" "${JAVA_FILES[@]}"
+          if grep -rnE "Runtime\.getRuntime|ProcessBuilder|java\.net\.|Socket\b|ServerSocket\b" army/src/army/; then
+            echo "Forbidden API usage detected in army/src/army/"
+            exit 1
+          fi
+          echo "Strict Java lint and static security checks passed."
 
   build-army-bots:
     name: Build Army Robots & CoreMathTest
@@ -213,3 +253,67 @@ jobs:
         with:
           name: results-${{ matrix.battle }}
           path: ${{ runner.temp }}/results.txt
+
+  champions-gauntlet:
+    name: Champions Gauntlet & Release Bundle
+    runs-on: ubuntu-latest
+    needs: build-army-bots
+    steps:
+      - name: Checkout repository
+        run: |
+          BRANCH="${{ github.head_ref || github.ref_name }}"
+          git clone --depth=1 --branch "$BRANCH" "https://github.com/${{ github.repository }}.git" .
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up JDK 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Restore or download Robocode ${{ env.ROBOCODE_VERSION }}
+        id: cache-robocode
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/robocode-setup.jar
+          key: robocode-setup-${{ env.ROBOCODE_VERSION }}
+
+      - name: Download Robocode if cache miss
+        if: steps.cache-robocode.outputs.cache-hit != 'true'
+        run: curl -fsSL -o "${{ runner.temp }}/robocode-setup.jar" "${{ env.ROBOCODE_URL }}"
+
+      - name: Download compiled army artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: army-tanks-build
+          path: army/
+
+      - name: Run Army vs Season 1 Champions Gauntlet
+        run: |
+          mkdir -p "${{ runner.temp }}/robocode"
+          unzip -q "${{ runner.temp }}/robocode-setup.jar" -d "${{ runner.temp }}/robocode"
+          chmod +x "${{ runner.temp }}/robocode/"*.sh
+          ROUNDS="${{ inputs.smoke_rounds || '5' }}"
+          python3 scripts/run_gauntlet.py \
+            --robocode-home "${{ runner.temp }}/robocode" \
+            --rounds "$ROUNDS" \
+            --out dashboard/army-standings.json
+          {
+            echo "### Champions Gauntlet ($ROUNDS rounds)"
+            echo '```json'
+            cat dashboard/army-standings.json
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload Championship Release Bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: army-championship-bundle
+          path: |
+            army/dist/army-tanks.jar
+            army/battles/*.battle
+            dashboard/army-standings.json

@@ -1,0 +1,8 @@
+# Champions Gauntlet: Swanand's Army Champions vs Season 1 AI Competitors
+robocode.battleField.width=1000
+robocode.battleField.height=800
+robocode.battle.numRounds=10
+robocode.battle.gunCoolingRate=0.1
+robocode.battle.rules.inactivityTime=450
+robocode.battle.hideEnemyNames=false
+robocode.battle.selectedRobots=army.duel.ChronoMatcher*,army.boss.BigBull*,army.duel.ApexWaveSurfer*,army.evo.EvoTank*,army.special.CornerTurret*,ag.robo.AegisPrime*,codex.OrbitSentinel*,CopilotPulse*,kilo.KiloRobot*
