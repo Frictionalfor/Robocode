@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robocode Live Esports Caster</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .live-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 1.25rem; margin-top: 1rem; }
+  @media (max-width: 900px) { .live-grid { grid-template-columns: 1fr; } }
+  canvas { width: 100%; border: 1px solid #334155; background: #090e1a; border-radius: 8px; }
+  .panel { background: #0f172a; border: 1px solid #1e293b; border-radius: 8px; padding: 1rem; }
+  .feed-item { padding: 0.35rem 0; border-bottom: 1px solid #1e293b; font-size: 0.9rem; }
+  .hp-row { margin-bottom: 0.6rem; }
+  .hp-bar-bg { height: 10px; background: #1e293b; border-radius: 4px; overflow: hidden; }
+  .hp-bar-fill { height: 100%; transition: width 80ms linear; }
+</style>
+</head>
+<body>
+<h1>Robocode Live Battle Caster</h1>
+<p class="sub"><span id="status">Connecting to LiveBattleCaster (http://127.0.0.1:8765/events)...</span> · <a href="index.html">Championship Dashboard</a></p>
+<div class="live-grid">
+  <div class="panel">
+    <div id="clock" class="mono" style="margin-bottom:0.5rem">Round 0 · Turn 0</div>
+    <canvas id="minimap" width="1000" height="800"></canvas>
+  </div>
+  <div>
+    <div class="panel" style="margin-bottom:1rem">
+      <h3 style="margin-top:0">Live Tank Integrity</h3>
+      <div id="hp-list"></div>
+    </div>
+    <div class="panel">
+      <h3 style="margin-top:0">Play-by-Play Announcer</h3>
+      <div id="feed-list"></div>
+    </div>
+  </div>
+</div>
+<script>
+const COLORS = ['#38bdf8', '#f97316', '#22c55e', '#e879f9', '#facc15', '#ef4444', '#a78bfa', '#2dd4bf'];
+const canvas = document.getElementById('minimap');
+const ctx = canvas.getContext('2d');
+const statusEl = document.getElementById('status');
+const clockEl = document.getElementById('clock');
+const hpList = document.getElementById('hp-list');
+const feedList = document.getElementById('feed-list');
+
+function renderState(s) {
+  canvas.width = s.width || 1000;
+  canvas.height = s.height || 800;
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  clockEl.textContent = `Round ${s.round} · Turn ${s.turn}`;
+
+  ctx.fillStyle = '#fde047';
+  for (const b of (s.bullets || [])) {
+    ctx.fillRect(b[0] - 2, canvas.height - b[1] - 2, 5, 5);
+  }
+
+  const robots = [...(s.robots || [])];
+  robots.forEach((r, idx) => {
+    if (!r.alive) return;
+    const col = COLORS[idx % COLORS.length];
+    const cy = canvas.height - r.y;
+    ctx.save();
+    ctx.translate(r.x, cy);
+    ctx.rotate(r.heading);
+    ctx.fillStyle = col;
+    ctx.fillRect(-16, -18, 32, 36);
+    ctx.strokeStyle = '#ffffff';
+    ctx.strokeRect(-16, -18, 32, 36);
+    ctx.restore();
+    ctx.fillStyle = '#f8fafc';
+    ctx.font = '12px monospace';
+    ctx.fillText(`${r.name} (${Math.round(r.energy)})`, r.x - 35, cy - 24);
+  });
+
+  robots.sort((a, b) => b.energy - a.energy);
+  hpList.innerHTML = robots.map((r, i) => {
+    const pct = Math.max(0, Math.min(100, r.energy));
+    const col = r.alive ? COLORS[i % COLORS.length] : '#475569';
+    return `<div class="hp-row"><div class="mono" style="font-size:0.85rem">${r.name}: ${r.energy.toFixed(1)}</div><div class="hp-bar-bg"><div class="hp-bar-fill" style="width:${pct}%;background:${col}"></div></div></div>`;
+  }).join('');
+
+  feedList.innerHTML = (s.feed || []).map(msg => `<div class="feed-item mono">${msg}</div>`).join('');
+}
+
+const es = new EventSource('/events');
+es.onopen = () => { statusEl.textContent = 'LIVE STREAM CONNECTED'; };
+es.onmessage = (ev) => { renderState(JSON.parse(ev.data)); };
+es.onerror = () => { statusEl.textContent = 'Waiting for LiveBattleCaster stream...'; };
+</script>
+</body>
+</html>

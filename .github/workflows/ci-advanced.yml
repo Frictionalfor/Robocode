@@ -384,6 +384,11 @@ jobs:
             KingOfTheHillRunner "${{ runner.temp }}/robocode" \
             "army.prime.SwanandPrime*,army.gene.SwanandGeneBot*,army.duel.ChronoMatcher*,army.corps.JuggernautHeavy*" \
             dashboard/koth-standings.json 3
+          java -Xmx512M --add-opens=java.base/sun.net.www.protocol.jar=ALL-UNNAMED \
+            --add-opens=java.base/java.lang.reflect=ALL-UNNAMED \
+            -cp "${{ runner.temp }}/robocode/libs/*:${{ runner.temp }}/tools-bin" \
+            LiveBattleCaster "${{ runner.temp }}/robocode" \
+            "army.prime.SwanandPrime*,army.duel.ChronoMatcher*" --port 8765 --rounds 1
           {
             echo "### King of the Hill Zone Control"
             echo '```json'

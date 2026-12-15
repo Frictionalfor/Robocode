@@ -109,6 +109,8 @@ static int deploy_and_launch(const char *battle_path, int dry_run) {
 int main(int argc, char **argv) {
     int list_only = 0;
     int dry_run = 0;
+    int cast_mode = 0;
+    int port = 8765;
     int rounds = 10;
     int width = 1000;
     int height = 800;
@@ -121,6 +123,10 @@ int main(int argc, char **argv) {
             list_only = 1;
         } else if (strcmp(argv[i], "--dry-run") == 0) {
             dry_run = 1;
+        } else if (strcmp(argv[i], "--cast") == 0) {
+            cast_mode = 1;
+        } else if (strcmp(argv[i], "--port") == 0 && i + 1 < argc) {
+            port = atoi(argv[++i]);
         } else if (strcmp(argv[i], "--preset") == 0 && i + 1 < argc) {
             preset = argv[++i];
         } else if (strcmp(argv[i], "--robots") == 0 && i + 1 < argc) {
@@ -182,6 +188,21 @@ int main(int argc, char **argv) {
     }
 
     if (robots) {
+        if (cast_mode) {
+            char cmd[2048];
+            snprintf(cmd, sizeof(cmd),
+                     "cd army && ./build.sh --deploy && cd .. && "
+                     "java -Xmx512M --add-opens=java.base/sun.net.www.protocol.jar=ALL-UNNAMED "
+                     "--add-opens=java.base/java.lang.reflect=ALL-UNNAMED "
+                     "-cp \"/var/lib/flatpak/app/org.robocode.Robocode/current/active/files/share/robocode/libs/*:army/bin-tools\" "
+                     "LiveBattleCaster \"%s/.var/app/org.robocode.Robocode/data\" \"%s\" --gui --port %d --rounds %d",
+                     getenv("HOME"), robots, port, rounds);
+            if (dry_run) {
+                printf("[dry-run] %s\n", cmd);
+                return 0;
+            }
+            return system(cmd) == 0 ? 0 : 1;
+        }
         if (write_battle_file(out_path, robots, rounds, width, height) != 0) {
             return 1;
         }
