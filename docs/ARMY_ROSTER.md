@@ -22,7 +22,12 @@ army/
     ├── formation/            # PhalanxSquad (shield wall) vs PincerSquad (flanking wings)
     ├── vip/                  # Protect-the-VIP (EscortTeam) vs AssassinTeam
     ├── evo/                  # Persistent self-evolving EvoTank (saves genes via getDataFile)
+    ├── prime/                # SwanandPrime k-NN Dynamic Clustering + Multi-Wave Surfing duelist
+    ├── gene/                 # SwanandGeneBot 10-gene DNA tank (bred by scripts/breed_bot.c)
     ├── special/              # 6 specialist archetypes (MirageDodger, MirrorPhantom, BulletShielder, etc.)
+    ├── tactical/             # Tactical pack (GhostWalker, OrbitalArtillery, MagneticSpinner, VortexCharger)
+    ├── cyber/                # Cyber pack (PulseSniper, EchoTracker, ShadowDecoy, OverdriveBruiser)
+    ├── legends/              # Melee legends pack (HydraHead, TitanAnchor, LightningFlanker, NovaChaos)
     └── test/                 # Standalone CoreMathTest verification suite
 ```
 
